@@ -6,9 +6,9 @@ The Great Crypto VC Job Board aggregates dozens of crypto VC and Web3 job portal
 
 [![Build](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/ci.yaml/badge.svg)](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/ci.yaml)
 [![Refresh live job postings](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/refresh-jobs.yaml/badge.svg)](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/refresh-jobs.yaml)
-[![Deploy](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/deploy.yaml/badge.svg)](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/deploy.yaml)
+[![Deploy to Netlify](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/deploy.yaml/badge.svg)](https://github.com/ishaaqziyan/VC-Job-Board/actions/workflows/deploy.yaml)
 
-Built on [![Internet Computer portal](https://img.shields.io/badge/Internet-Computer-grey?logo=internet%20computer)](https://internetcomputer.org) 🚀
+Built with Astro and deployed to Netlify. 🚀
 
 There's no separate unit test suite yet — the Build badge reflects `astro check` (type-checking + content-collection schema validation) plus a full production build, which is the project's current correctness gate.
 
@@ -28,9 +28,16 @@ GitHub only fires scheduled workflows as they exist on the repository's default 
 
 ## Secrets
 
-Deploy credentials are centralized in [Doppler](https://doppler.com) (project `vc-jobs`, config `prd`) rather than duplicated across GitHub Secrets and local machines:
+Netlify deployment uses two GitHub Actions repository secrets:
 
-- `DFX_IDENTITY_PEM` — the identity `deploy.yaml` imports into `icp-cli` to deploy to ICP. GitHub Actions only needs the single `DOPPLER_TOKEN` secret (a Doppler service token scoped to `vc-jobs`/`prd`) to pull it at deploy time.
+- `NETLIFY_AUTH_TOKEN` — a Netlify personal access token.
+- `NETLIFY_SITE_ID` — the site ID from the Netlify site settings.
+
+The production deploy runs after pushes to `main`; it builds `dist/` and publishes it to the configured Netlify site. Configure the existing `cryptovcjobs.ishaaq.org` custom domain and its DNS in Netlify to keep the public URL unchanged. The refresh button continues to trigger the GitHub refresh workflow and reports completion by polling this deploy workflow.
+
+To roll back to ICP, restore the previous `.github/workflows/deploy.yaml` from Git history and re-enable its deploy identity secrets in Doppler. The ICP canister configuration remains in `icp.yaml` during the transition; no canister or deployment data is deleted.
+
+Deploy credentials for the Cloudflare refresh Worker remain centralized in [Doppler](https://doppler.com) (project `vc-jobs`, config `prd`):
 - `GITHUB_TOKEN` (fine-grained PAT, `Actions: Read and write` on this repo only) — used by the Cloudflare Worker (`worker/`) that backs the **Refresh now** button. Set it on the Worker with:
   ```
   doppler secrets get GITHUB_TOKEN --plain --project vc-jobs --config prd | npx wrangler secret put GITHUB_TOKEN

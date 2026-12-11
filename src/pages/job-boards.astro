@@ -4,6 +4,7 @@ import { Image } from "astro:assets";
 import Article from "../components/Article.astro";
 import Background from "../components/Background.astro";
 import BaseHead from "../components/BaseHead.astro";
+import AnnouncementBanner from "../components/AnnouncementBanner.astro";
 import icpLogo from "../assets/icp-logo.png";
 import { logos } from "../data/logos";
 import { SITE_TITLE, SITE_DESCRIPTION, SITE_SOCIAL_IMAGE } from "../consts";
@@ -35,6 +36,7 @@ const cards = boards
   </head>
 
   <body class="min-h-screen flex flex-col">
+    <AnnouncementBanner />
     <header class="sticky top-0 z-10 bg-gray-950/80 backdrop-blur-md text-white py-4">
       <nav class="container mx-auto px-4 flex flex-wrap justify-between items-center gap-4">
         <div class="flex flex-wrap items-center gap-4">
