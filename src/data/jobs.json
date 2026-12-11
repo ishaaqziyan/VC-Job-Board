@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T22:36:13.752Z",
+  "fetchedAt": "2026-12-11T10:28:22.154Z",
   "boards": [
     {
       "id": "a16z-crypto",
@@ -89,7 +89,7 @@
       "id": "digital-currency-group",
       "title": "Digital Currency Group",
       "fetched": 20,
-      "total": 1109,
+      "total": 1110,
       "skipped": null
     },
     {
@@ -271,7 +271,7 @@
       "id": "solana-ecosystem-job-board",
       "title": "Solana Ecosystem Job Board",
       "fetched": 20,
-      "total": 455,
+      "total": 436,
       "skipped": null
     },
     {
@@ -301,13 +301,6 @@
       "fetched": 20,
       "total": 1844,
       "skipped": null
-    },
-    {
-      "id": "arbitrum-ecosystem-job-board",
-      "title": "Arbitrum Ecosystem Job Board",
-      "fetched": 0,
-      "total": null,
-      "skipped": "not Getro"
     },
     {
       "id": "castle-ventures",
@@ -599,13 +592,13 @@
       }
     },
     {
-      "id": "multicoin-capital:102321766",
-      "title": "Sr. Manager, Growth Operations",
+      "id": "multicoin-capital:102321764",
+      "title": "Maintenance Engineer",
       "company": "StreamingFast",
       "companyLogo": "https://cdn.getro.com/companies/545e5a67-d915-4487-846e-18f69d52e690-1761558080",
-      "location": "Los Angeles, CA, USA",
+      "location": "Dallas, TX, USA",
       "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/sr-manager-growth-operations-at-hadrian-4496859219",
+      "url": "https://www.linkedin.com/jobs/view/maintenance-engineer-at-hadrian-4498857821",
       "postedAt": "2026-12-08T21:49:16.000Z",
       "board": {
         "id": "multicoin-capital",
@@ -921,20 +914,6 @@
       }
     },
     {
-      "id": "polychain-capital:102503113",
-      "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
-      "company": "Crusoe",
-      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Crusoe/b0a39581-eb77-4a2e-a0d9-d9d273477704",
-      "postedAt": "2026-12-10T11:07:26.000Z",
-      "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
-      }
-    },
-    {
       "id": "polychain-capital:102503115",
       "title": "Vice President of Product Management, Infrastructure as a Service (IaaS)",
       "company": "Crusoe",
@@ -942,6 +921,20 @@
       "location": "San Francisco, CA, USA",
       "remote": false,
       "url": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf",
+      "postedAt": "2026-12-10T11:07:26.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
+      "id": "polychain-capital:102503113",
+      "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+      "company": "Crusoe",
+      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/Crusoe/b0a39581-eb77-4a2e-a0d9-d9d273477704",
       "postedAt": "2026-12-10T11:07:26.000Z",
       "board": {
         "id": "polychain-capital",
@@ -991,6 +984,20 @@
       }
     },
     {
+      "id": "polychain-capital:102501075",
+      "title": "Site Reliability Engineer",
+      "company": "Coinbase",
+      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
+      "location": "United States",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/coinbase/jobs/8460910",
+      "postedAt": "2026-12-10T11:02:09.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
       "id": "polychain-capital:102501072",
       "title": "Sales Enablement Manager",
       "company": "Coinbase",
@@ -1012,20 +1019,6 @@
       "location": "Berlin, Germany",
       "remote": false,
       "url": "https://boards.greenhouse.io/coinbase/jobs/8460725",
-      "postedAt": "2026-12-10T11:02:09.000Z",
-      "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
-      }
-    },
-    {
-      "id": "polychain-capital:102501075",
-      "title": "Site Reliability Engineer",
-      "company": "Coinbase",
-      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
-      "location": "United States",
-      "remote": true,
-      "url": "https://boards.greenhouse.io/coinbase/jobs/8460910",
       "postedAt": "2026-12-10T11:02:09.000Z",
       "board": {
         "id": "polychain-capital",
@@ -1453,6 +1446,20 @@
       }
     },
     {
+      "id": "electric-capital:102538611",
+      "title": "Associate Director, Strategic Transactions",
+      "company": "San Francisco Compute Company",
+      "companyLogo": "https://cdn.getro.com/companies/ccd5c0f4-6b45-45f7-b2ee-5b2e4104835d-1763429950",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/sfcompute/5e2d266d-4a59-430b-93cc-b5f4ad45b740",
+      "postedAt": "2026-12-10T12:17:38.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
       "id": "electric-capital:102538617",
       "title": "Technical Marketing & Events Lead",
       "company": "San Francisco Compute Company",
@@ -1474,20 +1481,6 @@
       "location": "San Francisco, CA, USA",
       "remote": false,
       "url": "https://jobs.ashbyhq.com/sfcompute/93bfdeb4-a7a9-448a-911b-ccd98e05512a",
-      "postedAt": "2026-12-10T12:17:38.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:102538611",
-      "title": "Associate Director, Strategic Transactions",
-      "company": "San Francisco Compute Company",
-      "companyLogo": "https://cdn.getro.com/companies/ccd5c0f4-6b45-45f7-b2ee-5b2e4104835d-1763429950",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/sfcompute/5e2d266d-4a59-430b-93cc-b5f4ad45b740",
       "postedAt": "2026-12-10T12:17:38.000Z",
       "board": {
         "id": "electric-capital",
@@ -1629,6 +1622,20 @@
       "remote": false,
       "url": "https://boards.greenhouse.io/yuma/jobs/5379498004",
       "postedAt": "2025-06-12T11:40:48.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:102637102",
+      "title": "Head of Compliance",
+      "company": "CoinJar",
+      "companyLogo": "https://cdn.getro.com/companies/5e502f90-ed1e-46f1-a793-5e5023c3bdc7-1762220536",
+      "location": "Melbourne, FL, USA",
+      "remote": false,
+      "url": "https://www.coinjar.com/careers#86mwrziha8mpz94is916ausx3&:~:text=Head%20of%20Compliance",
+      "postedAt": "2026-12-11T07:47:36.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
@@ -1971,20 +1978,6 @@
       }
     },
     {
-      "id": "sv-angel:102545412",
-      "title": "AI Engineering Intern",
-      "company": "Forward Networks",
-      "companyLogo": "https://cdn.getro.com/companies/76eb219f-aa5d-4713-8aa5-21d3d1ac4c58-1761875360",
-      "location": "Santa Clara, CA, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/forwardnetworks/jobs/8228732003",
-      "postedAt": "2026-12-10T12:27:40.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
       "id": "sv-angel:102545413",
       "title": "Productivity Engineering Intern",
       "company": "Forward Networks",
@@ -1992,6 +1985,20 @@
       "location": "Santa Clara, CA, USA",
       "remote": false,
       "url": "https://boards.greenhouse.io/forwardnetworks/jobs/8228737003",
+      "postedAt": "2026-12-10T12:27:40.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:102545412",
+      "title": "AI Engineering Intern",
+      "company": "Forward Networks",
+      "companyLogo": "https://cdn.getro.com/companies/76eb219f-aa5d-4713-8aa5-21d3d1ac4c58-1761875360",
+      "location": "Santa Clara, CA, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/forwardnetworks/jobs/8228732003",
       "postedAt": "2026-12-10T12:27:40.000Z",
       "board": {
         "id": "sv-angel",
@@ -2027,6 +2034,20 @@
       }
     },
     {
+      "id": "coinfund:102545093",
+      "title": "Language Lead - Sardinian (Italy)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/f7b43430-b3c1-45d9-a81b-000264f7c0e0",
+      "postedAt": "2026-12-10T12:26:27.000Z",
+      "board": {
+        "id": "coinfund",
+        "title": "CoinFund"
+      }
+    },
+    {
       "id": "coinfund:102545091",
       "title": "Language Lead - Santali (India)",
       "company": "Perle",
@@ -2041,13 +2062,13 @@
       }
     },
     {
-      "id": "coinfund:102545093",
-      "title": "Language Lead - Sardinian (Italy)",
+      "id": "coinfund:102545096",
+      "title": "Language Lead - Tigrinya (Ethiopia)",
       "company": "Perle",
       "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
       "location": "Remote",
       "remote": true,
-      "url": "https://ats.rippling.com/perle/jobs/f7b43430-b3c1-45d9-a81b-000264f7c0e0",
+      "url": "https://ats.rippling.com/perle/jobs/3d1ddbb3-66ad-4eac-bae8-4e298bc42d0c",
       "postedAt": "2026-12-10T12:26:27.000Z",
       "board": {
         "id": "coinfund",
@@ -2083,20 +2104,6 @@
       }
     },
     {
-      "id": "coinfund:102545096",
-      "title": "Language Lead - Tigrinya (Ethiopia)",
-      "company": "Perle",
-      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://ats.rippling.com/perle/jobs/3d1ddbb3-66ad-4eac-bae8-4e298bc42d0c",
-      "postedAt": "2026-12-10T12:26:27.000Z",
-      "board": {
-        "id": "coinfund",
-        "title": "CoinFund"
-      }
-    },
-    {
       "id": "coinfund:102545097",
       "title": "Language Lead - Yiddish (USA)",
       "company": "Perle",
@@ -2111,20 +2118,6 @@
       }
     },
     {
-      "id": "coinfund:102545081",
-      "title": "Language Lead - Kurmanji Kurdish (Turkey)",
-      "company": "Perle",
-      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://ats.rippling.com/perle/jobs/a5ba3eba-e7b1-4df5-a674-b37d28c84034",
-      "postedAt": "2026-12-10T12:26:26.000Z",
-      "board": {
-        "id": "coinfund",
-        "title": "CoinFund"
-      }
-    },
-    {
       "id": "coinfund:102545079",
       "title": "Language Lead - Kurmanji Kurdish (Iraq)",
       "company": "Perle",
@@ -2132,6 +2125,20 @@
       "location": "Remote",
       "remote": true,
       "url": "https://ats.rippling.com/perle/jobs/9dbf55bc-8d1e-4f8b-9be4-02276c0abe8e",
+      "postedAt": "2026-12-10T12:26:26.000Z",
+      "board": {
+        "id": "coinfund",
+        "title": "CoinFund"
+      }
+    },
+    {
+      "id": "coinfund:102545081",
+      "title": "Language Lead - Kurmanji Kurdish (Turkey)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/a5ba3eba-e7b1-4df5-a674-b37d28c84034",
       "postedAt": "2026-12-10T12:26:26.000Z",
       "board": {
         "id": "coinfund",
@@ -2307,13 +2314,13 @@
       }
     },
     {
-      "id": "coinbase-ventures:102502412",
-      "title": "Marketing Associate",
+      "id": "coinbase-ventures:102502415",
+      "title": "Research and Content Marketing",
       "company": "Merge",
       "companyLogo": "https://cdn.getro.com/companies/6dcb067d-20a1-4d3c-abd1-3627210f74b3-1760923988",
       "location": "London, UK",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10",
+      "url": "https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607",
       "postedAt": "2026-12-10T11:05:09.000Z",
       "board": {
         "id": "coinbase-ventures",
@@ -2335,13 +2342,13 @@
       }
     },
     {
-      "id": "coinbase-ventures:102502415",
-      "title": "Research and Content Marketing",
+      "id": "coinbase-ventures:102502412",
+      "title": "Marketing Associate",
       "company": "Merge",
       "companyLogo": "https://cdn.getro.com/companies/6dcb067d-20a1-4d3c-abd1-3627210f74b3-1760923988",
       "location": "London, UK",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/mergemoney/541dfb77-aaca-4e5f-bba6-d79925acd607",
+      "url": "https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10",
       "postedAt": "2026-12-10T11:05:09.000Z",
       "board": {
         "id": "coinbase-ventures",
@@ -3903,6 +3910,244 @@
       }
     },
     {
+      "id": "solana-ecosystem-job-board:102545045",
+      "title": "Freelance Transcriptionist - Tigrinya (Ethiopia)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/ee81be42-0f6c-4dc8-98f2-52457307dff7",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545049",
+      "title": "Freelance Transcriptionist - Yiddish (USA)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/2a8237b7-7f16-4916-b784-a7a36d8e19ec",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545051",
+      "title": "Freelance Transcriptionist - Zaza (Turkey)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/ccd7ed06-4073-4865-bdf5-586687b3f285",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545055",
+      "title": "Language Lead - Bashkir (Kazakhstan)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/f85c4e41-7114-4d0a-aadf-b0382195d437",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545064",
+      "title": "Language Lead - Chuvash (Kazakhstan)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/0a0872de-7bc4-4e20-8832-1f21c7dc13e0",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545062",
+      "title": "Language Lead - Chuvash (Estonia)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/79b35c7c-4291-4eae-ad0c-5007d2d22fcd",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545053",
+      "title": "Language Lead - Asturian (Spain)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/1c51558d-c57b-40e6-9f3e-6c404979958b",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545059",
+      "title": "Language Lead - Bashkir (Turkey)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/e26a24cf-5be0-4147-8848-1a56d990c8ab",
+      "postedAt": "2026-12-10T12:26:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545025",
+      "title": "Freelance Transcriptionist - Nahuatl (Mexico)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/40757130-a743-4c60-ab52-78985e2d0cc7",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545034",
+      "title": "Freelance Transcriptionist - Saraiki (Pakistan)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/329f49ff-553f-49ec-ab2a-3d0b136717ec",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545040",
+      "title": "Freelance Transcriptionist - Tajik (Tajikistan)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/721f61fb-4dd3-4aac-b24e-6b8483de48f8",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545042",
+      "title": "Freelance Transcriptionist - Tajik (Uzbekistan)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/f205b631-cde9-4831-8047-cf5f481fff70",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545036",
+      "title": "Freelance Transcriptionist - Sardinian (Italy)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/ed335d8d-e425-48af-88f3-365a8b97d3af",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545029",
+      "title": "Freelance Transcriptionist - Occitan (France)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/9bb1e1e3-fa04-4d29-9e77-5172b436df5e",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545032",
+      "title": "Freelance Transcriptionist - Santali (India)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/4f36626c-1396-4b0d-b7d6-3f838e6998d4",
+      "postedAt": "2026-12-10T12:26:23.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545018",
+      "title": "Freelance Transcriptionist - Kurmanji Kurdish (Turkey)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/af41d83c-9674-4f1c-a85b-5bca2f06ff21",
+      "postedAt": "2026-12-10T12:26:22.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:102545017",
+      "title": "Freelance Transcriptionist - Kurmanji Kurdish (Iraq)",
+      "company": "Perle",
+      "companyLogo": "https://cdn.getro.com/companies/1baebd27-2555-569c-9077-192a8d4d0e3d-1755599971",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://ats.rippling.com/perle/jobs/17c87f08-6041-42bc-9574-7114c3fafb47",
+      "postedAt": "2026-12-10T12:26:22.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
       "id": "monad-ecosystem-job-board:99418967",
       "title": "Trading Lead",
       "company": "Monad Foundation",
@@ -4771,20 +5016,6 @@
       }
     },
     {
-      "id": "castle-ventures:102325910",
-      "title": "Customer Support Supervisor",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Guadalajara, Jalisco, Mexico",
-      "remote": false,
-      "url": "https://mx.linkedin.com/jobs/view/customer-support-supervisor-at-f%C3%A9lix-4499018140",
-      "postedAt": "2026-12-09T01:10:46.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
       "id": "castle-ventures:102325909",
       "title": "Senior Software Engineer (Argentina)",
       "company": "Félix",
@@ -4792,6 +5023,20 @@
       "location": "Buenos Aires, Argentina",
       "remote": false,
       "url": "https://ar.linkedin.com/jobs/view/senior-software-engineer-argentina-at-f%C3%A9lix-4498650453",
+      "postedAt": "2026-12-09T01:10:46.000Z",
+      "board": {
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
+      }
+    },
+    {
+      "id": "castle-ventures:102325910",
+      "title": "Customer Support Supervisor",
+      "company": "Félix",
+      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
+      "location": "Guadalajara, Jalisco, Mexico",
+      "remote": false,
+      "url": "https://mx.linkedin.com/jobs/view/customer-support-supervisor-at-f%C3%A9lix-4499018140",
       "postedAt": "2026-12-09T01:10:46.000Z",
       "board": {
         "id": "castle-ventures",
