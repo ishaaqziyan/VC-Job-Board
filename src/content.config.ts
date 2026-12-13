@@ -6,20 +6,13 @@ const boards = defineCollection({
   loader: file("src/data/boards.json"),
   schema: z.object({
     title: z.string().min(1),
-    // Board thumbnails can be local assets or remote image URLs.
     url: z.url(),
-    // Filename within src/assets/logos/. Deliberately a plain string rather
-    // than the image() helper: image() makes Astro emit the unoptimized
-    // original into dist/_astro alongside the webp (3.3MB of files nothing
-    // references). The page resolves this through a static import map
-    // instead (src/data/logos.ts), which emits only the optimized output,
-    // and still fails the build on a missing file.
-    image: z.string().refine(
-      (value) =>
-        /^[\w.-]+\.(png|jpe?g|webp|avif)$/i.test(value) ||
-        /^https:\/\//i.test(value),
-      "must be an image filename or HTTPS URL",
-    ),
+    image: z
+      .string()
+      .refine(
+        (value) => value === "/monad.png" || /^https:\/\//i.test(value),
+        "must be an HTTPS image URL or /monad.png",
+      ),
     description: z.string().optional(),
   }),
 });

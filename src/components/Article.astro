@@ -1,21 +1,13 @@
 ---
-import { Image } from "astro:assets";
-import type { ImageMetadata } from "astro";
-
 interface Props {
   title: string;
-  image: ImageMetadata | string;
-  remoteImage?: boolean;
+  image: string;
   description?: string;
   url: string;
   hasLiveListings: boolean;
 }
 
-const { title, image, remoteImage = false, description, url, hasLiveListings } = Astro.props;
-
-// Cap the emitted width so a 1000px+ source logo isn't shipped at full size
-// for a ~400px slot, but never upscale a small one past its intrinsic width.
-const width = typeof image === "string" ? undefined : Math.min(image.width, 800);
+const { title, image, description, url, hasLiveListings } = Astro.props;
 ---
 
 <a
@@ -26,26 +18,13 @@ const width = typeof image === "string" ? undefined : Math.min(image.width, 800)
   class="group flex items-center gap-4 rounded-lg bg-white p-3 shadow-sm transition hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
 >
   <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded bg-gray-50 p-2">
-    {remoteImage && typeof image === "string" ? (
-      <img
-        src={image}
-        alt={`${title} logo`}
-        loading="lazy"
-        decoding="async"
-        class="max-h-full max-w-full object-contain"
-      />
-    ) : (
-      <Image
-        src={image as ImageMetadata}
-        alt={`${title} logo`}
-        width={width}
-        format="webp"
-        quality={80}
-        loading="lazy"
-        decoding="async"
-        class="max-h-full max-w-full object-contain"
-      />
-    )}
+    <img
+      src={image}
+      alt={`${title} logo`}
+      loading="lazy"
+      decoding="async"
+      class="max-h-full max-w-full object-contain"
+    />
   </div>
   <div class="flex min-w-0 grow flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
     <div class="min-w-0">

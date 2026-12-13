@@ -6,7 +6,6 @@ import Background from "../components/Background.astro";
 import BaseHead from "../components/BaseHead.astro";
 import AnnouncementBanner from "../components/AnnouncementBanner.astro";
 import icpLogo from "../assets/icp-logo.png";
-import { logos } from "../data/logos";
 import { SITE_TITLE, SITE_DESCRIPTION, SITE_SOCIAL_IMAGE } from "../consts";
 
 const boards = await getCollection("boards");
@@ -21,15 +20,9 @@ const trackedBoardTitles = new Set(
 
 const cards = boards
   .map(({ data }) => {
-    const remoteImage = /^https:\/\//i.test(data.image);
-    const logo = remoteImage ? data.image : logos[data.image];
-    if (!logo) {
-      throw new Error(
-        `Missing logo "src/assets/logos/${data.image}" for board "${data.title}".`,
-      );
-    }
+    const logo = data.image;
     const hasLiveListings = trackedBoardTitles.has(data.title.trim().toLowerCase());
-    return { ...data, logo, remoteImage, hasLiveListings };
+    return { ...data, logo, hasLiveListings };
   })
   .sort((a, b) => a.title.localeCompare(b.title));
 ---
@@ -98,7 +91,6 @@ const cards = boards
               <Article
                 title={card.title}
                 image={card.logo}
-                remoteImage={card.remoteImage}
                 description={card.description}
                 url={card.url}
                 hasLiveListings={card.hasLiveListings}

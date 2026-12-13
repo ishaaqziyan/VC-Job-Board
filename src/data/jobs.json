@@ -3,7 +3,7 @@
   "boards": [
     {
       "id": "a16z-crypto",
-      "title": "A16z Crypto",
+      "title": "a16z Frontier",
       "fetched": 0,
       "total": null,
       "skipped": "not Getro"
@@ -65,24 +65,10 @@
       "skipped": "not Getro"
     },
     {
-      "id": "fabric-ventures",
-      "title": "Fabric Ventures",
-      "fetched": 0,
-      "total": null,
-      "skipped": "not Getro"
-    },
-    {
       "id": "electric-capital",
       "title": "Electric Capital",
       "fetched": 20,
       "total": 194,
-      "skipped": null
-    },
-    {
-      "id": "delphi-labs",
-      "title": "Delphi Labs",
-      "fetched": 20,
-      "total": 158,
       "skipped": null
     },
     {
@@ -219,24 +205,10 @@
       "skipped": null
     },
     {
-      "id": "jump-capital",
-      "title": "Jump Capital",
-      "fetched": 0,
-      "total": null,
-      "skipped": "page fetch failed (404)"
-    },
-    {
       "id": "foundation-capital",
       "title": "Foundation Capital",
       "fetched": 20,
       "total": 1466,
-      "skipped": null
-    },
-    {
-      "id": "placeholder-ventures",
-      "title": "Placeholder Ventures",
-      "fetched": 11,
-      "total": 11,
       "skipped": null
     },
     {
@@ -1674,202 +1646,6 @@
       "board": {
         "id": "electric-capital",
         "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "delphi-labs:92233796",
-      "title": "Sr. Associate, Corporate Development",
-      "company": "Offchain Labs",
-      "companyLogo": "https://cdn.getro.com/companies/759680c8-444d-4124-8d36-4371d9d74992-1763516397",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.lever.co/offchainlabs/0403a086-e64e-464d-9268-bd0ba3d6572b",
-      "postedAt": "2026-09-04T12:50:12.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92149192",
-      "title": "Senior Penetration Tester (AWS)",
-      "company": "Offchain Labs",
-      "companyLogo": "https://cdn.getro.com/companies/759680c8-444d-4124-8d36-4371d9d74992-1763516397",
-      "location": "United States",
-      "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/senior-penetration-tester-aws-at-offchain-4455253174",
-      "postedAt": "2026-09-03T15:01:56.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146643",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "Taiwan",
-      "remote": false,
-      "url": "https://tw.linkedin.com/jobs/view/principal-quant-at-grvt-4461536801",
-      "postedAt": "2026-09-03T14:54:27.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146644",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "South Korea",
-      "remote": false,
-      "url": "https://kr.linkedin.com/jobs/view/principal-quant-at-grvt-4461553483",
-      "postedAt": "2026-09-03T14:54:27.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146642",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "Malaysia",
-      "remote": false,
-      "url": "https://my.linkedin.com/jobs/view/principal-quant-at-grvt-4461544612",
-      "postedAt": "2026-09-03T14:54:27.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146639",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "hong kong",
-      "remote": false,
-      "url": "https://hk.linkedin.com/jobs/view/principal-quant-at-grvt-4461534794",
-      "postedAt": "2026-09-03T14:54:26.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146636",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "Singapore",
-      "remote": false,
-      "url": "https://sg.linkedin.com/jobs/view/principal-quant-at-grvt-4461544613",
-      "postedAt": "2026-09-03T14:54:26.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92146630",
-      "title": "Principal Quant",
-      "company": "GRVT",
-      "companyLogo": "https://cdn.getro.com/companies/a5db0ddd-56cc-412b-a3ee-8af823f6d25a-1761442219",
-      "location": "Vietnam",
-      "remote": false,
-      "url": "https://vn.linkedin.com/jobs/view/principal-quant-at-grvt-4461530936",
-      "postedAt": "2026-09-03T14:54:26.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:92110217",
-      "title": "Cinematic Artist",
-      "company": "CCP Games",
-      "companyLogo": "https://cdn.getro.com/companies/a5b517de-1309-453c-841c-5e75e8dd83ed-1760751700",
-      "location": "Reykjav\u00edk, Iceland",
-      "remote": false,
-      "url": "https://careers.ccpgames.com/en/postings/83d3c3c0-cc3e-4806-8605-575ac786f363",
-      "postedAt": "2026-09-03T13:32:20.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:91986120",
-      "title": "Head of Product - Ethena Pay",
-      "company": "Ethena Labs",
-      "companyLogo": "https://cdn.getro.com/companies/df54245a-b7b8-426e-9374-e365ee9d3ae3-1762651978",
-      "location": null,
-      "remote": false,
-      "url": "https://careers.ethena.fi/jobs/8157785-head-of-product-ethena-pay",
-      "postedAt": "2026-09-02T13:38:43.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:91986121",
-      "title": "Senior/Staff iOS Engineer (iOS Lead) - Ethena Pay",
-      "company": "Ethena Labs",
-      "companyLogo": "https://cdn.getro.com/companies/df54245a-b7b8-426e-9374-e365ee9d3ae3-1762651978",
-      "location": null,
-      "remote": false,
-      "url": "https://careers.ethena.fi/jobs/8157776-senior-staff-ios-engineer-ios-lead-ethena-pay",
-      "postedAt": "2026-09-02T13:38:43.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:91986122",
-      "title": "Senior/Staff Software Engineer - Ethena Pay",
-      "company": "Ethena Labs",
-      "companyLogo": "https://cdn.getro.com/companies/df54245a-b7b8-426e-9374-e365ee9d3ae3-1762651978",
-      "location": null,
-      "remote": false,
-      "url": "https://careers.ethena.fi/jobs/8157767-senior-staff-software-engineer-ethena-pay",
-      "postedAt": "2026-09-02T13:38:43.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:91986123",
-      "title": "Engineering Manager / Tech Lead - Ethena Pay",
-      "company": "Ethena Labs",
-      "companyLogo": "https://cdn.getro.com/companies/df54245a-b7b8-426e-9374-e365ee9d3ae3-1762651978",
-      "location": null,
-      "remote": false,
-      "url": "https://careers.ethena.fi/jobs/8157757-engineering-manager-tech-lead-ethena-pay",
-      "postedAt": "2026-09-02T13:38:43.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
-      }
-    },
-    {
-      "id": "delphi-labs:91697591",
-      "title": "Senior Backend Engineer",
-      "company": "Offchain Labs",
-      "companyLogo": "https://cdn.getro.com/companies/759680c8-444d-4124-8d36-4371d9d74992-1763516397",
-      "location": "United States",
-      "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-offchain-4460881278",
-      "postedAt": "2026-08-31T14:06:01.000Z",
-      "board": {
-        "id": "delphi-labs",
-        "title": "Delphi Labs"
       }
     },
     {
@@ -4068,160 +3844,6 @@
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "placeholder-ventures:90736276",
-      "title": "Senior Backend Engineer",
-      "company": "Zerion",
-      "companyLogo": "https://cdn.getro.com/companies/acf4a824-cc27-4e95-a652-68ad9470da39-1761644569",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.lever.co/zerion/d10ab83b-f425-49c2-bc93-09a14e97c2b8",
-      "postedAt": "2026-08-21T13:11:25.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:89739466",
-      "title": "Strategic Finance Partner",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/4a1320ee-8d8c-440f-a817-7e233044d2ef",
-      "postedAt": "2026-08-13T10:25:07.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:89515721",
-      "title": "Director of Business Development, Financial Institutions",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/c3707b91-da6a-49ce-90d2-30f5d44bb495",
-      "postedAt": "2026-08-11T12:38:11.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:87456688",
-      "title": "Head of Korea",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "South Korea",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/ac2614cd-5050-4594-87a1-56ffa2c6c3ff",
-      "postedAt": "2026-07-24T13:30:24.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:83365295",
-      "title": "Head of Japan",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "Japan",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/64b15075-270b-4e07-91a7-52a90f590da0",
-      "postedAt": "2026-06-19T13:10:41.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:76451753",
-      "title": "Quantitative Researcher",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/9b6bdf21-f522-4ac6-a1e9-6b1c34a2ef0d",
-      "postedAt": "2026-04-28T04:39:03.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:68869134",
-      "title": "Head of DeFi",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/1dd61a59-3592-47f7-af0a-2d3197e659ef",
-      "postedAt": "2026-02-28T11:50:47.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:68455809",
-      "title": "DeFi Growth Lead",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/c62f41a9-6164-4bf1-be68-646172c1733f",
-      "postedAt": "2026-02-23T21:24:12.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:59403881",
-      "title": "Open Application",
-      "company": "Orca",
-      "companyLogo": "https://cdn.getro.com/companies/4ba42879-b00c-4d97-8120-1ace9a49f12b-1761385365",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/orca/67824dda-de40-448e-ba76-87ed4e06d05f",
-      "postedAt": "2025-09-25T13:00:32.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:23215083",
-      "title": "Full-Stack Software Engineer ",
-      "company": "Tensor",
-      "companyLogo": "https://cdn.getro.com/companies/f31502e9-ad6b-43d2-82d4-b7b759058abb-1761097194",
-      "location": "Toronto, ON, Canada",
-      "remote": true,
-      "url": "https://jobs.placeholder.vc/companies/tensor/jobs/23215083-full-stack-software-engineer",
-      "postedAt": "2023-02-21T18:31:36.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
-      }
-    },
-    {
-      "id": "placeholder-ventures:20377375",
-      "title": "Other roles? We're not hiring, but send us a note!",
-      "company": "Tally",
-      "companyLogo": "https://cdn.getro.com/companies/ef2752c4-9baa-41bf-9d04-99c300383294-1761385367",
-      "location": null,
-      "remote": false,
-      "url": "https://hirevise.com/tally/positions/other-roles-were-not-hiring-but-send-us-a-note-nke8n4778",
-      "postedAt": "2022-11-22T12:39:42.000Z",
-      "board": {
-        "id": "placeholder-ventures",
-        "title": "Placeholder Ventures"
       }
     },
     {
