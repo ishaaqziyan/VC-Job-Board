@@ -21,21 +21,26 @@ const searchKey = [title, company, location, boardTitle].filter(Boolean).join(" 
 
 <a
   href={url}
+  role="listitem"
   target="_blank"
   rel="noopener noreferrer"
   data-job-search={searchKey}
+  data-job-keywords={title.toLowerCase()}
+  data-job-location={location?.trim().toLowerCase() ?? ""}
   data-job-remote={remote ? "true" : "false"}
   data-job-solana={boardId === "solana-ecosystem-job-board" ? "true" : "false"}
-  class="group flex flex-col gap-1 bg-white shadow-sm rounded-lg p-4 border border-gray-100 transition hover:shadow-md hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
+  class="group flex flex-col gap-2 px-4 py-4 transition hover:bg-white/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-lavender-blue-500 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
 >
-  <h4 class="font-bold text-black group-hover:text-lavender-blue-600 leading-snug">{title}</h4>
-  {company && <p class="text-sm text-gray-700">{company}</p>}
-  <div class="mt-2 flex flex-wrap items-center gap-2 text-xs text-gray-500">
+  <div class="min-w-0">
+    <h4 class="font-bold text-white group-hover:text-lavender-blue-300 leading-snug">{title}</h4>
+    {company && <p class="mt-1 text-sm text-gray-300">{company}</p>}
+  </div>
+  <div class="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-300 sm:justify-end">
     {location && <span>{location}</span>}
     {remote && (
-      <span class="rounded-full bg-lavender-blue-50 text-lavender-blue-700 px-2 py-0.5 font-medium">Remote</span>
+      <span class="rounded-full bg-lavender-blue-500/20 px-2 py-0.5 font-medium text-lavender-blue-200">Remote</span>
     )}
-    {posted && <span>· Posted {posted}</span>}
+    {posted && <span class="text-gray-400">Posted {posted}</span>}
+    <span class="text-gray-400">via {boardTitle}</span>
   </div>
-  <p class="mt-1 text-xs text-gray-400">via {boardTitle}</p>
 </a>
