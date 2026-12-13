@@ -2,11 +2,13 @@ import { defineCollection } from "astro:content";
 import { z } from "zod";
 import { file } from "astro/loaders";
 
+const httpUrl = z.url({ protocol: /^https?$/i });
+
 const boards = defineCollection({
   loader: file("src/data/boards.json"),
   schema: z.object({
     title: z.string().min(1),
-    url: z.url(),
+    url: httpUrl,
     image: z
       .string()
       .refine(
@@ -44,10 +46,10 @@ const jobs = defineCollection({
   schema: z.object({
     title: z.string().min(1),
     company: z.string().nullable(),
-    companyLogo: z.url().nullable(),
+    companyLogo: httpUrl.nullable(),
     location: z.string().nullable(),
     remote: z.boolean(),
-    url: z.url(),
+    url: httpUrl,
     postedAt: z.string().nullable(),
     board: z.object({ id: z.string(), title: z.string() }),
   }),
