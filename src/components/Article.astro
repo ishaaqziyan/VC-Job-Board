@@ -15,7 +15,7 @@ const { title, image, description, url, hasLiveListings } = Astro.props;
   target="_blank"
   rel="noopener noreferrer"
   data-board-title={title.toLowerCase()}
-  class="group flex items-center gap-4 rounded-lg bg-white p-3 shadow-sm transition hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
+  class="group flex items-center gap-4 rounded-lg border border-gray-700 bg-gray-900 p-3 shadow-sm transition hover:border-gray-600 hover:bg-gray-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
 >
   <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded bg-gray-50 p-2">
     <img
@@ -28,13 +28,13 @@ const { title, image, description, url, hasLiveListings } = Astro.props;
   </div>
   <div class="flex min-w-0 grow flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
     <div class="min-w-0">
-      <h3 class="font-bold text-black leading-snug">{title}</h3>
-      <p class={`mt-1 text-xs font-medium ${hasLiveListings ? "text-green-700" : "text-gray-500"}`}>
+      <h3 class="font-bold text-white leading-snug">{title}</h3>
+      <p class={`mt-1 text-xs font-medium ${hasLiveListings ? "text-green-300" : "text-gray-400"}`}>
         {hasLiveListings ? "Tracked on /jobs" : "External board only"}
       </p>
-      {description && <p class="mt-1 text-sm text-gray-600">{description}</p>}
+      {description && <p class="mt-1 text-sm text-gray-300">{description}</p>}
     </div>
-    <span class="shrink-0 text-sm font-semibold text-lavender-blue-700 group-hover:text-lavender-blue-900">
+    <span class="shrink-0 text-sm font-semibold text-lavender-blue-300 group-hover:text-white">
       View openings &rarr;
     </span>
   </div>
