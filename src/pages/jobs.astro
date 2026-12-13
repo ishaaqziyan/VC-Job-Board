@@ -116,23 +116,23 @@ const jobBoardCount = jobsFile.boards.filter((b: { skipped: string | null }) => 
                 type="search"
                 placeholder="Search role, company, or location…"
                 autocomplete="off"
-                class="w-full rounded-lg border-2 border-transparent bg-white/10 px-4 py-2 text-white placeholder-white/60 focus:outline-none focus:border-lavender-blue-500 focus:bg-white/5"
+                class="w-full rounded-lg border-2 border-gray-700 bg-gray-900 px-4 py-2 text-white placeholder-gray-400 transition focus:outline-none focus:border-lavender-blue-400 focus:ring-2 focus:ring-lavender-blue-500/30"
               />
             </label>
             <label class="sr-only" for="job-location">Filter by location</label>
             <select
               id="job-location"
-              class="min-w-[200px] rounded-lg border-2 border-transparent bg-gray-900 px-4 py-2 text-white focus:outline-none focus:border-lavender-blue-500"
+              class="min-w-[200px] rounded-lg border-2 border-gray-700 bg-gray-900 px-4 py-2 text-white focus:outline-none focus:border-lavender-blue-400 focus:ring-2 focus:ring-lavender-blue-500/30"
             >
               <option value="">All locations</option>
               {locations.map((location) => <option value={location.toLowerCase()}>{location}</option>)}
             </select>
-            <label class="flex items-center gap-2 text-sm text-gray-300 select-none">
-              <input id="job-remote-only" type="checkbox" class="rounded border-gray-300" />
+            <label class="flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-900 px-3 py-2 text-sm text-gray-200 select-none">
+              <input id="job-remote-only" type="checkbox" class="rounded border-gray-500 accent-lavender-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500/50" />
               Remote only
             </label>
-            <label class="flex items-center gap-2 text-sm text-gray-300 select-none">
-              <input id="job-solana-only" type="checkbox" class="rounded border-gray-300" />
+            <label class="flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-900 px-3 py-2 text-sm text-gray-200 select-none">
+              <input id="job-solana-only" type="checkbox" class="rounded border-gray-500 accent-lavender-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500/50" />
               Solana ecosystem only
             </label>
           </div>
@@ -144,7 +144,7 @@ const jobBoardCount = jobsFile.boards.filter((b: { skipped: string | null }) => 
                   type="button"
                   data-keyword-terms={terms.join("|")}
                   aria-pressed="false"
-                  class="rounded-full border border-white/20 px-3 py-1.5 text-xs text-gray-300 transition hover:border-lavender-blue-300 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500 aria-pressed:border-lavender-blue-300 aria-pressed:bg-lavender-blue-500 aria-pressed:text-white"
+                  class="rounded-full border border-gray-700 bg-gray-900 px-3 py-1.5 text-xs text-gray-200 transition hover:border-lavender-blue-300 hover:bg-gray-800 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500 aria-pressed:border-lavender-blue-300 aria-pressed:bg-lavender-blue-500 aria-pressed:text-white"
                 >
                   {label}
                 </button>
