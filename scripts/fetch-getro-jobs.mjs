@@ -94,6 +94,8 @@ async function fetchBoard(board) {
   }));
 
   const jobs = allJobs.filter((job) => {
+    const normalizedLocation = (job.location ?? "").toLowerCase().replace(/[^a-z]/g, "");
+    if (normalizedLocation.includes("telaviv")) return false;
     if (!isValidUrl(job.url)) {
       console.warn(`  [skip] ${job.id}: invalid url ${JSON.stringify(job.url)}`);
       return false;
