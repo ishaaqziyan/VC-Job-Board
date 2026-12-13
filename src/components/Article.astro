@@ -8,9 +8,10 @@ interface Props {
   remoteImage?: boolean;
   description?: string;
   url: string;
+  hasLiveListings: boolean;
 }
 
-const { title, image, remoteImage = false, description, url } = Astro.props;
+const { title, image, remoteImage = false, description, url, hasLiveListings } = Astro.props;
 
 // Cap the emitted width so a 1000px+ source logo isn't shipped at full size
 // for a ~400px slot, but never upscale a small one past its intrinsic width.
@@ -22,34 +23,39 @@ const width = typeof image === "string" ? undefined : Math.min(image.width, 800)
   target="_blank"
   rel="noopener noreferrer"
   data-board-title={title.toLowerCase()}
-  class="group flex flex-col bg-white shadow-md rounded-lg overflow-hidden transition hover:shadow-xl hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
+  class="group flex items-center gap-4 rounded-lg bg-white p-3 shadow-sm transition hover:shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-blue-500"
 >
-  {remoteImage && typeof image === "string" ? (
-    <img
-      src={image}
-      alt={`${title} logo`}
-      loading="lazy"
-      decoding="async"
-      class="w-full h-48 object-contain bg-white p-4"
-    />
-  ) : (
-    <Image
-      src={image as ImageMetadata}
-      alt={`${title} logo`}
-      width={width}
-      format="webp"
-      quality={80}
-      loading="lazy"
-      decoding="async"
-      class="w-full h-48 object-contain bg-white p-4"
-    />
-  )}
-  <div class="p-4 grow flex flex-col">
-    <h3 class="text-xl font-bold mb-2 text-black">{title}</h3>
-    {description && <p class="text-gray-600 mb-4">{description}</p>}
-    <span
-      class="mt-auto self-start bg-lavender-blue-500 group-hover:bg-lavender-blue-600 text-white font-bold text-sm py-2 px-4 rounded transition"
-    >
+  <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded bg-gray-50 p-2">
+    {remoteImage && typeof image === "string" ? (
+      <img
+        src={image}
+        alt={`${title} logo`}
+        loading="lazy"
+        decoding="async"
+        class="max-h-full max-w-full object-contain"
+      />
+    ) : (
+      <Image
+        src={image as ImageMetadata}
+        alt={`${title} logo`}
+        width={width}
+        format="webp"
+        quality={80}
+        loading="lazy"
+        decoding="async"
+        class="max-h-full max-w-full object-contain"
+      />
+    )}
+  </div>
+  <div class="flex min-w-0 grow flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+    <div class="min-w-0">
+      <h3 class="font-bold text-black leading-snug">{title}</h3>
+      <p class={`mt-1 text-xs font-medium ${hasLiveListings ? "text-green-700" : "text-gray-500"}`}>
+        {hasLiveListings ? "Tracked on /jobs" : "External board only"}
+      </p>
+      {description && <p class="mt-1 text-sm text-gray-600">{description}</p>}
+    </div>
+    <span class="shrink-0 text-sm font-semibold text-lavender-blue-700 group-hover:text-lavender-blue-900">
       View openings &rarr;
     </span>
   </div>
