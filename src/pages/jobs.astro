@@ -12,6 +12,31 @@ const jobEntries = await getCollection("jobs");
 const jobs = jobEntries
   .map((e) => e.data)
   .sort((a, b) => (b.postedAt ?? "").localeCompare(a.postedAt ?? ""));
+const locations = [
+  ...new Set(jobs.map((job) => job.location?.trim()).filter((location): location is string => Boolean(location))),
+].sort((a, b) => a.localeCompare(b));
+const keywordFilters = [
+  { label: "DevRel", terms: ["devrel", "developer relations", "developer advocate", "developer evangelist"] },
+  { label: "Socials", terms: ["social", "social media"] },
+  { label: "Engineering", terms: ["engineer", "engineering"] },
+  { label: "Product", terms: ["product"] },
+  { label: "Design", terms: ["design", "designer"] },
+  { label: "Marketing", terms: ["marketing"] },
+  { label: "Sales", terms: ["sales", "account executive"] },
+  { label: "Business Development", terms: ["business development"] },
+  { label: "Operations", terms: ["operations", "operator"] },
+  { label: "Data", terms: ["data", "analytics"] },
+  { label: "Security", terms: ["security", "infosec", "cybersecurity"] },
+  { label: "Finance", terms: ["finance", "accounting", "treasury"] },
+  { label: "Legal", terms: ["legal", "compliance", "counsel"] },
+  { label: "Community", terms: ["community"] },
+  { label: "Growth", terms: ["growth", "acquisition"] },
+  { label: "Customer Success", terms: ["customer success"] },
+  { label: "Partnerships", terms: ["partnership"] },
+  { label: "Content", terms: ["content", "editorial", "communications"] },
+  { label: "People & Recruiting", terms: ["people", "recruit", "talent", "human resources"] },
+  { label: "Research", terms: ["research", "scientist"] },
+];
 
 const jobsFile = JSON.parse(
   await (await import("node:fs/promises")).readFile("src/data/jobs.json", "utf8"),
@@ -91,23 +116,47 @@ const jobBoardCount = jobsFile.boards.filter((b: { skipped: string | null }) => 
                 type="search"
                 placeholder="Search role, company, or location…"
                 autocomplete="off"
-                class="w-full rounded-lg border-2 border-transparent bg-white/10 px-4 py-2 text-white placeholder-white/60 focus:outline-none focus:border-lavender-blue-500 focus:bg-white/5"
+                class="w-full rounded-lg border-2 border-gray-700 bg-gray-900 px-4 py-2 text-white placeholder-gray-400 transition focus:outline-none focus:border-lavender-blue-400 focus:ring-2 focus:ring-lavender-blue-500/30"
               />
             </label>
-            <label class="flex items-center gap-2 text-sm text-gray-300 select-none">
-              <input id="job-remote-only" type="checkbox" class="rounded border-gray-300" />
+            <label class="sr-only" for="job-location">Filter by location</label>
+            <select
+              id="job-location"
+              class="min-w-[200px] rounded-lg border-2 border-gray-700 bg-gray-900 px-4 py-2 text-white focus:outline-none focus:border-lavender-blue-400 focus:ring-2 focus:ring-lavender-blue-500/30"
+            >
+              <option value="">All locations</option>
+              {locations.map((location) => <option value={location.toLowerCase()}>{location}</option>)}
+            </select>
+            <label class="flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-900 px-3 py-2 text-sm text-gray-200 select-none">
+              <input id="job-remote-only" type="checkbox" class="rounded border-gray-500 accent-lavender-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500/50" />
               Remote only
             </label>
-            <label class="flex items-center gap-2 text-sm text-gray-300 select-none">
-              <input id="job-solana-only" type="checkbox" class="rounded border-gray-300" />
+            <label class="flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-900 px-3 py-2 text-sm text-gray-200 select-none">
+              <input id="job-solana-only" type="checkbox" class="rounded border-gray-500 accent-lavender-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500/50" />
               Solana ecosystem only
             </label>
           </div>
+          <fieldset class="mb-4">
+            <legend class="mb-2 text-sm font-medium text-gray-300">Keywords <span class="font-normal text-gray-400">(select up to 20)</span></legend>
+            <div id="job-keywords" class="flex flex-wrap gap-2">
+              {keywordFilters.map(({ label, terms }) => (
+                <button
+                  type="button"
+                  data-keyword-terms={terms.join("|")}
+                  aria-pressed="false"
+                  class="rounded-full border border-gray-700 bg-gray-900 px-3 py-1.5 text-xs text-gray-200 transition hover:border-lavender-blue-300 hover:bg-gray-800 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-blue-500 aria-pressed:border-lavender-blue-300 aria-pressed:bg-lavender-blue-500 aria-pressed:text-white"
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <p id="job-keyword-count" class="sr-only" aria-live="polite">0 of 20 keywords selected</p>
+          </fieldset>
 
           <p id="job-count" class="mb-4 text-sm text-gray-300" aria-live="polite">
             Showing {jobs.length} of {jobs.length} roles
           </p>
-          <div id="job-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div id="job-list" role="list" class="divide-y divide-white/10 border-y border-white/10">
             {jobs.map((job) => (
               <JobCard
                 title={job.title}
@@ -141,37 +190,70 @@ const jobBoardCount = jobsFile.boards.filter((b: { skipped: string | null }) => 
 
     <script>
       const jobInput = document.getElementById("job-search") as HTMLInputElement;
+      const locationFilter = document.getElementById("job-location") as HTMLSelectElement;
       const remoteOnly = document.getElementById("job-remote-only") as HTMLInputElement;
       const solanaOnly = document.getElementById("job-solana-only") as HTMLInputElement;
-      const jobGrid = document.getElementById("job-grid") as HTMLElement;
-      const jobCards = Array.from(jobGrid.children) as HTMLElement[];
-      const jobTotal = jobCards.length;
+      const keywordButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("#job-keywords button"));
+      const keywordCount = document.getElementById("job-keyword-count") as HTMLElement;
+      const selectedKeywords = new Set<HTMLButtonElement>();
+      const jobList = document.getElementById("job-list") as HTMLElement;
+      const jobRows = Array.from(jobList.children) as HTMLElement[];
+      const jobTotal = jobRows.length;
       const jobCountEl = document.getElementById("job-count") as HTMLElement;
       const jobEmptyEl = document.getElementById("job-empty") as HTMLElement;
 
       function applyJobFilter() {
         const query = jobInput.value.trim().toLowerCase();
+        const selectedLocation = locationFilter.value;
         const onlyRemote = remoteOnly.checked;
         const onlySolana = solanaOnly.checked;
+        const keywordMatches = (row: HTMLElement) => {
+          if (selectedKeywords.size === 0) return true;
+          const title = row.dataset.jobKeywords ?? "";
+          return Array.from(selectedKeywords).some((button) =>
+            (button.dataset.keywordTerms ?? "").split("|").some((term) => title.includes(term)),
+          );
+        };
         let shown = 0;
 
-        for (const card of jobCards) {
-          const matchesQuery = !query || (card.dataset.jobSearch ?? "").includes(query);
-          const matchesRemote = !onlyRemote || card.dataset.jobRemote === "true";
-          const matchesSolana = !onlySolana || card.dataset.jobSolana === "true";
-          const matches = matchesQuery && matchesRemote && matchesSolana;
-          card.classList.toggle("hidden", !matches);
+        for (const row of jobRows) {
+          const matchesQuery = !query || (row.dataset.jobSearch ?? "").includes(query);
+          const matchesLocation = !selectedLocation || row.dataset.jobLocation === selectedLocation;
+          const matchesRemote = !onlyRemote || row.dataset.jobRemote === "true";
+          const matchesSolana = !onlySolana || row.dataset.jobSolana === "true";
+          const matches = matchesQuery && matchesLocation && matchesRemote && matchesSolana && keywordMatches(row);
+          row.classList.toggle("hidden", !matches);
           if (matches) shown++;
         }
 
         jobCountEl.textContent = `Showing ${shown} of ${jobTotal} roles`;
         jobEmptyEl.classList.toggle("hidden", shown !== 0);
-        jobGrid.classList.toggle("hidden", shown === 0);
+        jobList.classList.toggle("hidden", shown === 0);
       }
 
       jobInput.addEventListener("input", applyJobFilter);
+      locationFilter.addEventListener("change", applyJobFilter);
       remoteOnly.addEventListener("change", applyJobFilter);
       solanaOnly.addEventListener("change", applyJobFilter);
+
+      function updateKeywordSelection() {
+        const atLimit = selectedKeywords.size >= 20;
+        for (const button of keywordButtons) {
+          const selected = selectedKeywords.has(button);
+          button.setAttribute("aria-pressed", String(selected));
+          button.disabled = atLimit && !selected;
+        }
+        keywordCount.textContent = `${selectedKeywords.size} of 20 keywords selected`;
+        applyJobFilter();
+      }
+
+      for (const button of keywordButtons) {
+        button.addEventListener("click", () => {
+          if (selectedKeywords.has(button)) selectedKeywords.delete(button);
+          else if (selectedKeywords.size < 20) selectedKeywords.add(button);
+          updateKeywordSelection();
+        });
+      }
     </script>
 
     <script>

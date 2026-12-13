@@ -21,7 +21,7 @@
       const { createShaderRenderer } = await import("shadertown");
       const renderer = createShaderRenderer(canvas, {
         shader: "aurora",
-        params: { speed: 0.35, intensity: 0.8, warp: 0.45 },
+        params: { speed: 0.35, intensity: 0.8, warp: 0.45, exposure: 1.75, stars: 0 },
         dpr: [1, 1.25],
         paused: reducedMotion,
         onStatus(status) {

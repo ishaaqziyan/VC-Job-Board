@@ -57,5 +57,4 @@ Deploy credentials for the Cloudflare refresh Worker remain centralized in [Dopp
 ## Adding a new job board
 
 1. Run `npm run discover-boards` (after adding a candidate to `scripts/board-candidates.json`) to confirm it's Getro-powered.
-2. Add a logo to `src/assets/logos/`.
-3. Add an entry to `src/data/boards.json` with `title`, `url`, and `image` (the logo filename).
+2. Add an entry to `src/data/boards.json` with `title`, `url`, and `image` (a direct HTTPS logo URL).

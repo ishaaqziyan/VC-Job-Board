@@ -6,8 +6,8 @@
 // { "title": "...", "url": "..." } you maintain by hand. This script does
 // not discover firms on its own; it only tells you whether a URL you
 // already suspect is a VC job board is Getro-powered and not already
-// tracked. A detected board still needs a logo added to
-// src/assets/logos/ and an entry added to src/data/boards.json by hand.
+// tracked. Add a direct HTTPS logo URL and an entry to src/data/boards.json
+// by hand to include a detected board.
 //
 // Run manually: node scripts/discover-boards.mjs
 import { readFile } from "node:fs/promises";
@@ -99,6 +99,6 @@ console.log(
 );
 if (detected.length > 0) {
   console.log(
-    "[discover-boards] Add each to src/data/boards.json with a logo in src/assets/logos/ to include it.",
+    "[discover-boards] Add each to src/data/boards.json with a direct HTTPS logo URL to include it.",
   );
 }
