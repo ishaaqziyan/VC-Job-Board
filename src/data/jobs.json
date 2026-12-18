@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T12:19:05.018Z",
+  "fetchedAt": "2026-12-18T12:40:22.618Z",
   "boards": [
     {
       "id": "a16z-crypto",
@@ -26,7 +26,7 @@
       "id": "multicoin-capital",
       "title": "Multicoin Capital",
       "fetched": 20,
-      "total": 500,
+      "total": 507,
       "skipped": null
     },
     {
@@ -68,21 +68,21 @@
       "id": "electric-capital",
       "title": "Electric Capital",
       "fetched": 20,
-      "total": 169,
+      "total": 176,
       "skipped": null
     },
     {
       "id": "digital-currency-group",
       "title": "Digital Currency Group",
       "fetched": 20,
-      "total": 1062,
+      "total": 1063,
       "skipped": null
     },
     {
       "id": "sv-angel",
       "title": "SV Angel",
       "fetched": 20,
-      "total": 2544,
+      "total": 2543,
       "skipped": null
     },
     {
@@ -208,7 +208,7 @@
       "id": "foundation-capital",
       "title": "Foundation Capital",
       "fetched": 20,
-      "total": 1403,
+      "total": 1406,
       "skipped": null
     },
     {
@@ -271,7 +271,7 @@
       "id": "blockchain-association",
       "title": "Blockchain Association",
       "fetched": 20,
-      "total": 1770,
+      "total": 1766,
       "skipped": null
     },
     {
@@ -305,14 +305,98 @@
   ],
   "jobs": [
     {
-      "id": "multicoin-capital:103340235",
-      "title": "Federal Portfolio Manager",
-      "company": "StreamingFast",
-      "companyLogo": "https://cdn.getro.com/companies/545e5a67-d915-4487-846e-18f69d52e690-1761558080",
-      "location": "Washington, DC, USA",
+      "id": "multicoin-capital:103369949",
+      "title": "Strategy & Operations Analyst, Bank Partnerships",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
       "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/federal-portfolio-manager-at-hadrian-4501610931",
-      "postedAt": "2026-12-17T16:07:37.000Z",
+      "url": "https://jobs.solana.com/companies/coinflow-labs/jobs/103336741-strategy-operations-analyst-bank-partnerships#content",
+      "postedAt": "2026-12-18T11:59:26.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369951",
+      "title": "Paralegal, Legal Operations",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/rain/jobs/103245741-paralegal-legal-operations#content",
+      "postedAt": "2026-12-18T11:59:26.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369950",
+      "title": "Creative Producer, Video & Motion",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/douro-labs-2/jobs/103332085-creative-producer-video-motion#content",
+      "postedAt": "2026-12-18T11:59:26.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369948",
+      "title": "Strategy & Operations Manager",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/coinflow-labs/jobs/103336742-strategy-operations-manager#content",
+      "postedAt": "2026-12-18T11:59:25.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369946",
+      "title": "Junior Software/Data Engineer",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/cow-dao/jobs/103351272-junior-software-data-engineer#content",
+      "postedAt": "2026-12-18T11:59:25.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369947",
+      "title": "Operations Analyst",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/coinflow-labs/jobs/103336745-operations-analyst#content",
+      "postedAt": "2026-12-18T11:59:25.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103369945",
+      "title": "Business Operations, Senior Associate",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/ondo-finance/jobs/103358954-business-operations-senior-associate#content",
+      "postedAt": "2026-12-18T11:59:25.000Z",
       "board": {
         "id": "multicoin-capital",
         "title": "Multicoin Capital"
@@ -326,6 +410,20 @@
       "location": "Los Angeles, CA, USA",
       "remote": false,
       "url": "https://www.linkedin.com/jobs/view/manufacturing-engineer-capabilities-tube-pipe-at-hadrian-4476630202",
+      "postedAt": "2026-12-17T16:07:37.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103340235",
+      "title": "Federal Portfolio Manager",
+      "company": "StreamingFast",
+      "companyLogo": "https://cdn.getro.com/companies/545e5a67-d915-4487-846e-18f69d52e690-1761558080",
+      "location": "Washington, DC, USA",
+      "remote": false,
+      "url": "https://www.linkedin.com/jobs/view/federal-portfolio-manager-at-hadrian-4501610931",
       "postedAt": "2026-12-17T16:07:37.000Z",
       "board": {
         "id": "multicoin-capital",
@@ -459,20 +557,6 @@
       }
     },
     {
-      "id": "multicoin-capital:103207613",
-      "title": "Language Lead - Tamil (Sri Lanka)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/506c7f72-8e5e-4fa4-8d3d-a14dac903f39?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
       "id": "multicoin-capital:103207614",
       "title": "Language Lead - Spanish (Colombia)",
       "company": "Solana",
@@ -494,90 +578,6 @@
       "location": null,
       "remote": false,
       "url": "https://ats.rippling.com/perle/jobs/77712aae-f249-4f14-ad9a-c5638a67ac2c?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207617",
-      "title": "Language Lead - Spanish (Spain)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/e9f41c88-3921-4ac4-ab93-9bf3d32bf41f?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207618",
-      "title": "Language Lead - Tamil (India)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/a524de35-0317-49cc-a467-53b58dfb7411?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207615",
-      "title": "Language Lead - Tamil (Singapore)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/6f2f13c7-aa74-48f6-8308-c72d7eac5369?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207620",
-      "title": "Language Lead - German (Romania)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/90066cb8-c1f9-4071-867c-41c418783d71?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207621",
-      "title": "Language Lead - German (Tunisia)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/adc31397-9333-4e2d-be39-82f261f9f091?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103207622",
-      "title": "Language Lead - German (Turkey)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://ats.rippling.com/perle/jobs/6dc2bb5b-fd12-4d00-a7f5-08bfb29dd989?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
       "postedAt": "2026-12-17T09:56:31.000Z",
       "board": {
         "id": "multicoin-capital",
@@ -1425,6 +1425,90 @@
       }
     },
     {
+      "id": "electric-capital:103207620",
+      "title": "Language Lead - German (Romania)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/90066cb8-c1f9-4071-867c-41c418783d71?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207617",
+      "title": "Language Lead - Spanish (Spain)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/e9f41c88-3921-4ac4-ab93-9bf3d32bf41f?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207618",
+      "title": "Language Lead - Tamil (India)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/a524de35-0317-49cc-a467-53b58dfb7411?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207613",
+      "title": "Language Lead - Tamil (Sri Lanka)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/506c7f72-8e5e-4fa4-8d3d-a14dac903f39?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207615",
+      "title": "Language Lead - Tamil (Singapore)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/6f2f13c7-aa74-48f6-8308-c72d7eac5369?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207622",
+      "title": "Language Lead - German (Turkey)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/6dc2bb5b-fd12-4d00-a7f5-08bfb29dd989?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
       "id": "electric-capital:103207619",
       "title": "Language Lead - Polish (Lithuania)",
       "company": "Solana",
@@ -1432,6 +1516,20 @@
       "location": null,
       "remote": false,
       "url": "https://ats.rippling.com/perle/jobs/2439ec3a-2968-4379-aa94-a097e98c0f2f?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
+      "postedAt": "2026-12-17T09:56:31.000Z",
+      "board": {
+        "id": "electric-capital",
+        "title": "Electric Capital"
+      }
+    },
+    {
+      "id": "electric-capital:103207621",
+      "title": "Language Lead - German (Tunisia)",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://ats.rippling.com/perle/jobs/adc31397-9333-4e2d-be39-82f261f9f091?utm_source=Solana+Network+Opportunities+job+board&utm_medium=getro.com&gh_src=Solana+Network+Opportunities+job+board",
       "postedAt": "2026-12-17T09:56:31.000Z",
       "board": {
         "id": "electric-capital",
@@ -1453,90 +1551,6 @@
       }
     },
     {
-      "id": "electric-capital:103116987",
-      "title": "Senior IT & Enterprise Security Engineer",
-      "company": "San Francisco Compute Company",
-      "companyLogo": "https://cdn.getro.com/companies/ccd5c0f4-6b45-45f7-b2ee-5b2e4104835d-1763429950",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/sfcompute/dea9d89f-055c-4171-b179-db293c8adf42",
-      "postedAt": "2026-12-16T12:15:52.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:103116887",
-      "title": "Treasury",
-      "company": "Aven",
-      "companyLogo": "https://cdn.getro.com/companies/b092798d-ab1a-430e-a4a9-abb18de25e8c-1760663811",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/Aven/5371035f-32cb-4515-9da5-000bff9f276d",
-      "postedAt": "2026-12-16T12:15:47.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:102885601",
-      "title": "Business Operations & Integration Lead",
-      "company": "Kraken",
-      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/kraken.com/f5b9f4f2-f160-4b96-823f-7bb0dcf65e08",
-      "postedAt": "2026-12-14T14:51:10.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:102818999",
-      "title": "Senior QA Automation Engineer - Consumer",
-      "company": "Kraken",
-      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
-      "location": "Brazil",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03",
-      "postedAt": "2026-12-12T14:18:17.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:102688946",
-      "title": "Senior Solutions Engineer",
-      "company": "Spruce Systems",
-      "companyLogo": "https://cdn.getro.com/companies/4d80d8c0-4f83-47d2-bb83-1d6bbdc8aecc-1760751068",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/spruceid/8d4119fe-8b6e-43ed-95b4-ff1d60b06a7a",
-      "postedAt": "2026-12-11T17:07:02.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:102650020",
-      "title": "Office Manager - San Francisco",
-      "company": "Kraken",
-      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/kraken.com/5d21c255-0f9a-43b3-b980-e93fa0812fd5",
-      "postedAt": "2026-12-11T15:46:56.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
       "id": "digital-currency-group:52462689",
       "title": "General Interest",
       "company": "Yuma",
@@ -1545,6 +1559,20 @@
       "remote": false,
       "url": "https://boards.greenhouse.io/yuma/jobs/5379498004",
       "postedAt": "2025-06-12T11:40:48.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103369118",
+      "title": "Receptionist / Front Desk Officer",
+      "company": "Axis Pay",
+      "companyLogo": "https://cdn.getro.com/companies/ecdf6f5c-344e-43d6-ad17-5a1b68211a1f-1761011417",
+      "location": "Cairo, Cairo Governorate, Egypt",
+      "remote": false,
+      "url": "https://eg.linkedin.com/jobs/view/receptionist-front-desk-officer-at-axis-4502314865",
+      "postedAt": "2026-12-18T11:49:34.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
@@ -1775,17 +1803,45 @@
       }
     },
     {
-      "id": "digital-currency-group:103215717",
-      "title": "Blockchain Engineer II, Protocols",
-      "company": "Chainalysis",
-      "companyLogo": "https://cdn.getro.com/companies/8fbc656e-121b-453d-8e6f-d3fe759a9634-1761788643",
-      "location": "New York, NY, USA",
+      "id": "sv-angel:103377387",
+      "title": "Professional Researchers: Interview on Day-to-Day Project Evolution",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "United States",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/chainalysis-careers/c46d0677-78e6-4f5a-b90d-7e9c9fa837c9",
-      "postedAt": "2026-12-17T10:29:47.000Z",
+      "url": "https://jobs.ashbyhq.com/terac/0cf8f21c-0902-4b06-9911-ce66cc5a9807",
+      "postedAt": "2026-12-18T12:39:41.000Z",
       "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103377390",
+      "title": "Professional Researchers: Interview on Evolving Project Responsibilities",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/terac/4d99742c-7364-4ab8-97b5-4dccbf1cc78d",
+      "postedAt": "2026-12-18T12:39:41.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103372117",
+      "title": "Senior Account Executive, AI Native",
+      "company": "Together AI",
+      "companyLogo": "https://cdn.getro.com/companies/44ed4c43-f71e-496f-bccc-2ad94ac8dd1d-1761269873",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/togetherai/jobs/5330232007",
+      "postedAt": "2026-12-18T12:15:23.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
       }
     },
     {
@@ -1825,6 +1881,34 @@
       "remote": false,
       "url": "https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c",
       "postedAt": "2026-12-18T12:07:38.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103368262",
+      "title": "Data Scientist",
+      "company": "Aurora",
+      "companyLogo": "https://cdn.getro.com/companies/e139a7ad-3017-4718-94d9-ea880135eb20-1761529213",
+      "location": "Pittsburgh, PA, USA",
+      "remote": false,
+      "url": "https://aurora.tech/careers/434dbfb2-9933-4cbd-a9dc-ef8350dc2544",
+      "postedAt": "2026-12-18T11:45:59.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103368256",
+      "title": "Customer Products Lead",
+      "company": "Aurora",
+      "companyLogo": "https://cdn.getro.com/companies/e139a7ad-3017-4718-94d9-ea880135eb20-1761529213",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://aurora.tech/careers/3edc3bdc-396f-455e-b2e4-4e9a2cfffd52",
+      "postedAt": "2026-12-18T11:45:57.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
@@ -1915,20 +1999,6 @@
       }
     },
     {
-      "id": "sv-angel:103345826",
-      "title": "Staff Engineer",
-      "company": "Rupa Health",
-      "companyLogo": "https://cdn.getro.com/companies/f7895355-002f-4037-bcf5-a28766cce4a0-1761183739",
-      "location": "Canada",
-      "remote": true,
-      "url": "https://jobs.lever.co/fullscript/f0454511-c65f-43c1-a51f-7b0d05e2b6e5",
-      "postedAt": "2026-12-17T21:56:59.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
       "id": "sv-angel:103345827",
       "title": "Staff Security Engineer, AI-Driven Detection & Response",
       "company": "Rupa Health",
@@ -1950,6 +2020,20 @@
       "location": "Toronto, ON, Canada",
       "remote": false,
       "url": "https://jobs.lever.co/fullscript/b4474afd-c31d-499a-b959-dae8082b732d",
+      "postedAt": "2026-12-17T21:56:59.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103345826",
+      "title": "Staff Engineer",
+      "company": "Rupa Health",
+      "companyLogo": "https://cdn.getro.com/companies/f7895355-002f-4037-bcf5-a28766cce4a0-1761183739",
+      "location": "Canada",
+      "remote": true,
+      "url": "https://jobs.lever.co/fullscript/f0454511-c65f-43c1-a51f-7b0d05e2b6e5",
       "postedAt": "2026-12-17T21:56:59.000Z",
       "board": {
         "id": "sv-angel",
@@ -1993,76 +2077,6 @@
       "remote": true,
       "url": "https://jobs.lever.co/fullscript/a8a911d6-d890-402c-a75e-940d9ccfdc41",
       "postedAt": "2026-12-17T21:56:52.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103345822",
-      "title": "Senior Business Systems Analyst, NetSuite",
-      "company": "Rupa Health",
-      "companyLogo": "https://cdn.getro.com/companies/f7895355-002f-4037-bcf5-a28766cce4a0-1761183739",
-      "location": "Toronto, ON, Canada",
-      "remote": false,
-      "url": "https://jobs.lever.co/fullscript/0f5579f1-3cd7-439a-90ae-a90eecd43f45",
-      "postedAt": "2026-12-17T21:56:51.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103345821",
-      "title": "Senior Accountant, Q2C",
-      "company": "Rupa Health",
-      "companyLogo": "https://cdn.getro.com/companies/f7895355-002f-4037-bcf5-a28766cce4a0-1761183739",
-      "location": "Toronto, ON, Canada",
-      "remote": false,
-      "url": "https://jobs.lever.co/fullscript/d04a76a5-0217-418a-88db-362942f8ba32",
-      "postedAt": "2026-12-17T21:56:50.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103345820",
-      "title": "Health and Safety Manager",
-      "company": "Rupa Health",
-      "companyLogo": "https://cdn.getro.com/companies/f7895355-002f-4037-bcf5-a28766cce4a0-1761183739",
-      "location": "Ashland, VA, USA",
-      "remote": false,
-      "url": "https://jobs.lever.co/fullscript/e83dd986-3715-4309-8d93-f9fca1630ebb",
-      "postedAt": "2026-12-17T21:56:48.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103332052",
-      "title": "Doula (Michigan)",
-      "company": "Pomelo Care",
-      "companyLogo": "https://cdn.getro.com/companies/cee3fad5-d9f7-4358-b65a-5a911d42b96d-1760837686",
-      "location": null,
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/pomelo-care/3a3d2ef2-404d-4e40-89a2-4f7153e9716f",
-      "postedAt": "2026-12-17T15:11:26.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103332051",
-      "title": "Payer Enrollment Specialist - Temp",
-      "company": "Pomelo Care",
-      "companyLogo": "https://cdn.getro.com/companies/cee3fad5-d9f7-4358-b65a-5a911d42b96d-1760837686",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/pomelo-care/3cc817c7-131f-4a8c-b1fd-08bf6ef0f5a5",
-      "postedAt": "2026-12-17T15:11:26.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
@@ -3343,6 +3357,20 @@
       }
     },
     {
+      "id": "blockchain-capital:102885601",
+      "title": "Business Operations & Integration Lead",
+      "company": "Kraken",
+      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/kraken.com/f5b9f4f2-f160-4b96-823f-7bb0dcf65e08",
+      "postedAt": "2026-12-14T14:51:10.000Z",
+      "board": {
+        "id": "blockchain-capital",
+        "title": "Blockchain Capital"
+      }
+    },
+    {
       "id": "spartan-group:102270048",
       "title": "GRC Manager",
       "company": "Offchain Labs",
@@ -3609,6 +3637,48 @@
       }
     },
     {
+      "id": "foundation-capital:103368808",
+      "title": "AI Outcomes Manager (Customer Success)",
+      "company": "Mode Analytics",
+      "companyLogo": "https://cdn.getro.com/companies/0721045b-fd2b-491d-97a1-d8a740927e3f-1760060536",
+      "location": "Bengaluru, Karnataka, India",
+      "remote": false,
+      "url": "https://in.linkedin.com/jobs/view/ai-outcomes-manager-customer-success-at-thoughtspot-4502323950",
+      "postedAt": "2026-12-18T11:47:44.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103368805",
+      "title": "Senior Security Analyst",
+      "company": "Mode Analytics",
+      "companyLogo": "https://cdn.getro.com/companies/0721045b-fd2b-491d-97a1-d8a740927e3f-1760060536",
+      "location": "Phoenix, AZ, USA",
+      "remote": false,
+      "url": "https://www.linkedin.com/jobs/view/senior-security-analyst-at-thoughtspot-4496973381",
+      "postedAt": "2026-12-18T11:47:43.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103368806",
+      "title": "Senior Product Excellence Program Manager",
+      "company": "Mode Analytics",
+      "companyLogo": "https://cdn.getro.com/companies/0721045b-fd2b-491d-97a1-d8a740927e3f-1760060536",
+      "location": "London, UK",
+      "remote": false,
+      "url": "https://uk.linkedin.com/jobs/view/senior-product-excellence-program-manager-at-thoughtspot-4499603855",
+      "postedAt": "2026-12-18T11:47:43.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
       "id": "foundation-capital:103336233",
       "title": "Mission Manager",
       "company": "Loft Orbital",
@@ -3763,20 +3833,6 @@
       }
     },
     {
-      "id": "foundation-capital:103290534",
-      "title": "Silicon Logical Design Engineer",
-      "company": "Graphcore",
-      "companyLogo": "https://cdn.getro.com/companies/5ce92c03-eb84-4917-b65c-5e9a4f9d826b-1761012705",
-      "location": "Cambridge, UK",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/graphcore/jobs/8990216002",
-      "postedAt": "2026-12-17T13:23:09.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
       "id": "foundation-capital:103290537",
       "title": "Staff Silicon Logical Design Engineer",
       "company": "Graphcore",
@@ -3784,6 +3840,20 @@
       "location": "Cambridge, UK",
       "remote": false,
       "url": "https://boards.greenhouse.io/graphcore/jobs/8990221002",
+      "postedAt": "2026-12-17T13:23:09.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103290534",
+      "title": "Silicon Logical Design Engineer",
+      "company": "Graphcore",
+      "companyLogo": "https://cdn.getro.com/companies/5ce92c03-eb84-4917-b65c-5e9a4f9d826b-1761012705",
+      "location": "Cambridge, UK",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/graphcore/jobs/8990216002",
       "postedAt": "2026-12-17T13:23:09.000Z",
       "board": {
         "id": "foundation-capital",
@@ -3841,34 +3911,6 @@
       "remote": false,
       "url": "https://boards.greenhouse.io/graphcore/jobs/8990219002",
       "postedAt": "2026-12-17T13:23:07.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103290490",
-      "title": "Principal Silicon Logical Design Engineer",
-      "company": "Graphcore",
-      "companyLogo": "https://cdn.getro.com/companies/5ce92c03-eb84-4917-b65c-5e9a4f9d826b-1761012705",
-      "location": "Cambridge, UK",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/graphcore/jobs/8990223002",
-      "postedAt": "2026-12-17T13:23:06.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103290500",
-      "title": "Senior DevOps Engineer",
-      "company": "Graphcore",
-      "companyLogo": "https://cdn.getro.com/companies/5ce92c03-eb84-4917-b65c-5e9a4f9d826b-1761012705",
-      "location": "Gdańsk, Poland",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/graphcore/jobs/8988104002",
-      "postedAt": "2026-12-17T13:23:06.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
@@ -4687,14 +4729,14 @@
       }
     },
     {
-      "id": "blockchain-association:103268740",
-      "title": "HR Operations and Data Analytics Specialist",
-      "company": "FlowTraders",
-      "companyLogo": "https://cdn.getro.com/companies/b1494166-7a46-4e20-816d-7a0f547a8976-1760664682",
-      "location": "Amsterdam, Netherlands",
+      "id": "blockchain-association:103254751",
+      "title": "Data Science Director, Compliance & AI",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "San Jose, CA, USA",
       "remote": false,
-      "url": "https://www.flowtraders.com/careers/job-description/8258206",
-      "postedAt": "2026-12-17T12:36:41.000Z",
+      "url": "https://boards.greenhouse.io/OKX/jobs/8237409003",
+      "postedAt": "2026-12-17T12:10:22.000Z",
       "board": {
         "id": "blockchain-association",
         "title": "Blockchain Association"
@@ -4708,20 +4750,6 @@
       "location": "Kuala Lumpur, Malaysia",
       "remote": false,
       "url": "https://boards.greenhouse.io/OKX/jobs/8237525003",
-      "postedAt": "2026-12-17T12:10:22.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103254751",
-      "title": "Data Science Director, Compliance & AI",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "San Jose, CA, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8237409003",
       "postedAt": "2026-12-17T12:10:22.000Z",
       "board": {
         "id": "blockchain-association",
@@ -4750,6 +4778,20 @@
       "location": "Kuala Lumpur, Malaysia",
       "remote": false,
       "url": "https://boards.greenhouse.io/OKX/jobs/8237529003",
+      "postedAt": "2026-12-17T12:10:22.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103254759",
+      "title": "VIP客户关系总监",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Southern Asia",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8237523003",
       "postedAt": "2026-12-17T12:10:22.000Z",
       "board": {
         "id": "blockchain-association",
@@ -4869,20 +4911,6 @@
       }
     },
     {
-      "id": "castle-ventures:103190238",
-      "title": "Strategic Senior Workforce Manager",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Mexico",
-      "remote": false,
-      "url": "https://mx.linkedin.com/jobs/view/strategic-senior-workforce-manager-at-f%C3%A9lix-4499332662",
-      "postedAt": "2026-12-16T18:01:55.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
       "id": "castle-ventures:103190239",
       "title": "Senior Site Reliability Engineer",
       "company": "Félix",
@@ -4890,6 +4918,20 @@
       "location": "Mexico",
       "remote": false,
       "url": "https://mx.linkedin.com/jobs/view/senior-site-reliability-engineer-at-f%C3%A9lix-4499750998",
+      "postedAt": "2026-12-16T18:01:55.000Z",
+      "board": {
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
+      }
+    },
+    {
+      "id": "castle-ventures:103190238",
+      "title": "Strategic Senior Workforce Manager",
+      "company": "Félix",
+      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
+      "location": "Mexico",
+      "remote": false,
+      "url": "https://mx.linkedin.com/jobs/view/strategic-senior-workforce-manager-at-f%C3%A9lix-4499332662",
       "postedAt": "2026-12-16T18:01:55.000Z",
       "board": {
         "id": "castle-ventures",
