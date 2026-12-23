@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:56:55.703Z",
+  "fetchedAt": "2026-12-23T13:44:06.636Z",
   "boards": [
     {
       "id": "a16z-crypto",
@@ -26,7 +26,7 @@
       "id": "multicoin-capital",
       "title": "Multicoin Capital",
       "fetched": 20,
-      "total": 526,
+      "total": 523,
       "skipped": null
     },
     {
@@ -47,14 +47,14 @@
       "id": "polychain-capital",
       "title": "Polychain Capital",
       "fetched": 20,
-      "total": 710,
+      "total": 712,
       "skipped": null
     },
     {
       "id": "galaxy-digital",
       "title": "Galaxy Digital",
-      "fetched": 20,
-      "total": 302,
+      "fetched": 19,
+      "total": 312,
       "skipped": null
     },
     {
@@ -68,21 +68,21 @@
       "id": "electric-capital",
       "title": "Electric Capital",
       "fetched": 20,
-      "total": 168,
+      "total": 170,
       "skipped": null
     },
     {
       "id": "digital-currency-group",
       "title": "Digital Currency Group",
-      "fetched": 18,
-      "total": 1030,
+      "fetched": 20,
+      "total": 1039,
       "skipped": null
     },
     {
       "id": "sv-angel",
       "title": "SV Angel",
       "fetched": 20,
-      "total": 2523,
+      "total": 2528,
       "skipped": null
     },
     {
@@ -110,28 +110,28 @@
       "id": "coinfund",
       "title": "CoinFund",
       "fetched": 20,
-      "total": 423,
+      "total": 422,
       "skipped": null
     },
     {
       "id": "coinbase-ventures",
       "title": "Coinbase Ventures",
       "fetched": 20,
-      "total": 365,
+      "total": 366,
       "skipped": null
     },
     {
       "id": "dragonfly-capital",
       "title": "Dragonfly Capital",
       "fetched": 20,
-      "total": 906,
+      "total": 911,
       "skipped": null
     },
     {
       "id": "variant-fund",
       "title": "Variant Fund",
-      "fetched": 20,
-      "total": 270,
+      "fetched": 19,
+      "total": 271,
       "skipped": null
     },
     {
@@ -187,7 +187,7 @@
       "id": "blockchain-capital",
       "title": "Blockchain Capital",
       "fetched": 20,
-      "total": 566,
+      "total": 572,
       "skipped": null
     },
     {
@@ -201,21 +201,21 @@
       "id": "spartan-group",
       "title": "Spartan Group",
       "fetched": 20,
-      "total": 34,
+      "total": 33,
       "skipped": null
     },
     {
       "id": "foundation-capital",
       "title": "Foundation Capital",
-      "fetched": 19,
-      "total": 1388,
+      "fetched": 20,
+      "total": 1402,
       "skipped": null
     },
     {
       "id": "outlier-ventures",
       "title": "Outlier Ventures",
       "fetched": 20,
-      "total": 173,
+      "total": 172,
       "skipped": null
     },
     {
@@ -243,7 +243,7 @@
       "id": "solana-ecosystem-job-board",
       "title": "Solana Ecosystem Job Board",
       "fetched": 20,
-      "total": 387,
+      "total": 388,
       "skipped": null
     },
     {
@@ -264,21 +264,21 @@
       "id": "bnb-chain-ecosystem-job-board",
       "title": "BNB Chain Ecosystem Job Board",
       "fetched": 20,
-      "total": 52,
+      "total": 51,
       "skipped": null
     },
     {
       "id": "blockchain-association",
       "title": "Blockchain Association",
-      "fetched": 18,
-      "total": 1658,
+      "fetched": 19,
+      "total": 1673,
       "skipped": null
     },
     {
       "id": "castle-ventures",
       "title": "Castle Ventures",
       "fetched": 20,
-      "total": 354,
+      "total": 357,
       "skipped": null
     },
     {
@@ -292,7 +292,7 @@
       "id": "jump-crypto",
       "title": "Jump Crypto",
       "fetched": 20,
-      "total": 197,
+      "total": 202,
       "skipped": null
     },
     {
@@ -304,6 +304,34 @@
     }
   ],
   "jobs": [
+    {
+      "id": "multicoin-capital:103885995",
+      "title": "Security Engineer - Incident Response",
+      "company": "Solana",
+      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.solana.com/companies/wormhole-2/jobs/103856110-security-engineer-incident-response#content",
+      "postedAt": "2026-12-23T11:36:02.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
+    {
+      "id": "multicoin-capital:103856110",
+      "title": "Security Engineer - Incident Response",
+      "company": "Wormhole",
+      "companyLogo": "https://cdn.getro.com/companies/e3a0c940-7419-4a7a-83ec-deefbdf7ae28-1765935584",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/asymmetric.re/e7a0aca9-f542-4158-95f2-f09778d2db1a",
+      "postedAt": "2026-12-23T10:10:24.000Z",
+      "board": {
+        "id": "multicoin-capital",
+        "title": "Multicoin Capital"
+      }
+    },
     {
       "id": "multicoin-capital:103807054",
       "title": "Associate General Counsel",
@@ -557,42 +585,14 @@
       }
     },
     {
-      "id": "multicoin-capital:103561488",
-      "title": "Senior HR Generalist",
-      "company": "Breeze",
-      "companyLogo": "https://cdn.getro.com/companies/7f351987-6a4b-4e04-a6ba-4e62743796b2-1762220277",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Breeze/90b29d94-88b4-4756-8dc9-0ac4275d6013",
-      "postedAt": "2026-12-20T14:44:26.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "multicoin-capital:103561484",
-      "title": "Staff Machine Learning Engineer - Risk",
-      "company": "Breeze",
-      "companyLogo": "https://cdn.getro.com/companies/7f351987-6a4b-4e04-a6ba-4e62743796b2-1762220277",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Breeze/abccdbf4-8d5a-4677-b2cc-33bf70d4ffe7",
-      "postedAt": "2026-12-20T14:44:25.000Z",
-      "board": {
-        "id": "multicoin-capital",
-        "title": "Multicoin Capital"
-      }
-    },
-    {
-      "id": "framework-ventures:103766413",
-      "title": "Senior Sales Executive - Banking and Capital Markets",
+      "id": "framework-ventures:103880748",
+      "title": "Senior Tax Analyst",
       "company": "Chainlink",
       "companyLogo": "https://cdn.getro.com/companies/apex-validation-benign-20260925.png",
-      "location": "New York, NY, USA",
+      "location": "Las Vegas, NV, USA",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/chainlink-labs/c329069d-2df7-4bf8-8570-e6917c50d18b",
-      "postedAt": "2026-12-22T11:34:17.000Z",
+      "url": "https://jobs.ashbyhq.com/chainlink-labs/2fd75f10-0238-4b9a-ac36-ab2ce5c3a942",
+      "postedAt": "2026-12-23T11:24:00.000Z",
       "board": {
         "id": "framework-ventures",
         "title": "Framework Ventures"
@@ -606,6 +606,20 @@
       "location": "Charlotte, NC, USA",
       "remote": false,
       "url": "https://jobs.ashbyhq.com/chainlink-labs/c563aa25-82e6-4659-a6ae-2141c559ba3e",
+      "postedAt": "2026-12-22T11:34:17.000Z",
+      "board": {
+        "id": "framework-ventures",
+        "title": "Framework Ventures"
+      }
+    },
+    {
+      "id": "framework-ventures:103766413",
+      "title": "Senior Sales Executive - Banking and Capital Markets",
+      "company": "Chainlink",
+      "companyLogo": "https://cdn.getro.com/companies/apex-validation-benign-20260925.png",
+      "location": "New York, NY, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/chainlink-labs/c329069d-2df7-4bf8-8570-e6917c50d18b",
       "postedAt": "2026-12-22T11:34:17.000Z",
       "board": {
         "id": "framework-ventures",
@@ -851,17 +865,59 @@
       }
     },
     {
-      "id": "framework-ventures:102871607",
-      "title": "Executive Assistant",
-      "company": "Chainlink",
-      "companyLogo": "https://cdn.getro.com/companies/apex-validation-benign-20260925.png",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/chainlink-labs/4c2cc1c1-c427-4a37-9fc4-dd0bce2782c4",
-      "postedAt": "2026-12-14T12:14:10.000Z",
+      "id": "polychain-capital:103880359",
+      "title": "Staff Network Engineer - IT Ops Engineering",
+      "company": "Coinbase",
+      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
+      "location": "United States",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/coinbase/jobs/8496999",
+      "postedAt": "2026-12-23T11:23:27.000Z",
       "board": {
-        "id": "framework-ventures",
-        "title": "Framework Ventures"
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
+      "id": "polychain-capital:103880357",
+      "title": "Senior Software Engineer, Native Mobile",
+      "company": "Coinbase",
+      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
+      "location": "Brazil",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/coinbase/jobs/8509053",
+      "postedAt": "2026-12-23T11:23:26.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
+      "id": "polychain-capital:103880349",
+      "title": "Engineering Manager, TRUST & Travel Rule",
+      "company": "Coinbase",
+      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
+      "location": "United States",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/coinbase/jobs/8507335",
+      "postedAt": "2026-12-23T11:23:26.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
+      "id": "polychain-capital:103880353",
+      "title": "Senior Engineering Manager, Coinbase Business",
+      "company": "Coinbase",
+      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
+      "location": "United States",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/coinbase/jobs/8507347",
+      "postedAt": "2026-12-23T11:23:26.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
       }
     },
     {
@@ -1089,59 +1145,115 @@
       }
     },
     {
-      "id": "polychain-capital:103401142",
-      "title": "Senior Manager, Finance - Supply Chain",
-      "company": "Crusoe",
-      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
-      "location": "Sunnyvale, CA, USA",
+      "id": "galaxy-digital:103859348",
+      "title": "Senior Manager, Technology Operations",
+      "company": "Talos",
+      "companyLogo": "https://cdn.getro.com/companies/d2667ba3-69c1-47fa-b6be-2ca665d86bd5-1770601606",
+      "location": "London, UK",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/Crusoe/6e602643-8cbf-4cb0-9afa-7e91fad7243f",
-      "postedAt": "2026-12-18T14:12:06.000Z",
+      "url": "https://jobs.ashbyhq.com/Talos-Trading/f494255c-b47e-4e1c-ae12-9c5f1cd28b77",
+      "postedAt": "2026-12-23T10:25:27.000Z",
       "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
       }
     },
     {
-      "id": "polychain-capital:103401144",
-      "title": "Senior Manager, Finance - Supply Chain",
-      "company": "Crusoe",
-      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
-      "location": "San Francisco, CA, USA",
+      "id": "galaxy-digital:103820416",
+      "title": "GTM Engineer, Partners",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "Miami, FL, USA",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/Crusoe/06623104-eff8-4c54-b13a-1432e129e59e",
-      "postedAt": "2026-12-18T14:12:06.000Z",
+      "url": "https://jobs.ashbyhq.com/karta/ed66c30f-4c61-4780-b920-c586c21fff07",
+      "postedAt": "2026-12-22T13:44:47.000Z",
       "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
       }
     },
     {
-      "id": "polychain-capital:103401146",
-      "title": "Senior Financial Analyst, Cloud Product Finance",
-      "company": "Crusoe",
-      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
-      "location": "San Francisco, CA, USA",
+      "id": "galaxy-digital:103820417",
+      "title": "Product Operations",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "São Paulo, SP, Brazil",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/Crusoe/fe47ed58-84bb-4693-b22a-b4348cb479b3",
-      "postedAt": "2026-12-18T14:12:06.000Z",
+      "url": "https://jobs.ashbyhq.com/karta/f5812230-3e5e-4a1f-9883-34a77fbf8be8",
+      "postedAt": "2026-12-22T13:44:47.000Z",
       "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
       }
     },
     {
-      "id": "polychain-capital:103401147",
-      "title": "Senior Financial Analyst, Cloud Product Finance",
-      "company": "Crusoe",
-      "companyLogo": "https://cdn.getro.com/companies/15632d41-e727-41b5-b3bd-db115adbba02-1763516385",
-      "location": "Bellevue, WA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Crusoe/3bb7c5ed-6598-4fd2-8192-30ac185589be",
-      "postedAt": "2026-12-18T14:12:06.000Z",
+      "id": "galaxy-digital:103820410",
+      "title": "Head of Brand",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/karta/45705ddb-6fe7-4e46-9cac-52d4533a11c3",
+      "postedAt": "2026-12-22T13:44:45.000Z",
       "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
+      }
+    },
+    {
+      "id": "galaxy-digital:103820411",
+      "title": "Head of Compliance",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/karta/8ac80e5f-56c6-4a27-9630-67c06152bdc2",
+      "postedAt": "2026-12-22T13:44:45.000Z",
+      "board": {
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
+      }
+    },
+    {
+      "id": "galaxy-digital:103820412",
+      "title": "Senior Manager, Client Events & Experiences (Sports & Hospitality)",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/karta/36964eac-dedb-4874-bfec-06011f89b4ba",
+      "postedAt": "2026-12-22T13:44:45.000Z",
+      "board": {
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
+      }
+    },
+    {
+      "id": "galaxy-digital:103820414",
+      "title": "Head of Legal",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/karta/ca34fa51-ba19-468b-8692-f484ad6a7421",
+      "postedAt": "2026-12-22T13:44:45.000Z",
+      "board": {
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
+      }
+    },
+    {
+      "id": "galaxy-digital:103820415",
+      "title": "Compliance Associate",
+      "company": "Karta",
+      "companyLogo": "https://cdn.getro.com/companies/c9a5ca97-dbf1-4b9c-9cb4-0bd71386074d-1782389730",
+      "location": "São Paulo, SP, Brazil",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/karta/af37d5d7-dcc2-4e3e-b232-7173565aa8aa",
+      "postedAt": "2026-12-22T13:44:45.000Z",
+      "board": {
+        "id": "galaxy-digital",
+        "title": "Galaxy Digital"
       }
     },
     {
@@ -1299,129 +1411,31 @@
       }
     },
     {
-      "id": "galaxy-digital:103041772",
-      "title": "Sales Engineer",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
-      "location": "United States",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4735161006",
-      "postedAt": "2026-12-15T14:07:05.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:103041768",
-      "title": "Sales Engineer",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
+      "id": "electric-capital:103841998",
+      "title": "Counsel, Commercial",
+      "company": "Bitwise Asset Management",
+      "companyLogo": "https://cdn.getro.com/companies/c8785aa7-e3a0-4025-8aec-b45e53f327c8-1761644530",
       "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4735159006",
-      "postedAt": "2026-12-15T14:07:05.000Z",
+      "url": "https://ats.rippling.com/bitwise-asset-management-inc/jobs/0c32d7f8-d725-477b-afc2-bed8e98fea5e",
+      "postedAt": "2026-12-23T07:13:22.000Z",
       "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
+        "id": "electric-capital",
+        "title": "Electric Capital"
       }
     },
     {
-      "id": "galaxy-digital:103041775",
-      "title": "Sales Engineer",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
-      "location": "Toronto, ON, Canada",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4735162006",
-      "postedAt": "2026-12-15T14:07:05.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:103041779",
-      "title": "Salesforce Administrator",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
+      "id": "electric-capital:103841995",
+      "title": "Assistant Counsel",
+      "company": "Bitwise Asset Management",
+      "companyLogo": "https://cdn.getro.com/companies/c8785aa7-e3a0-4025-8aec-b45e53f327c8-1761644530",
       "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4735330006",
-      "postedAt": "2026-12-15T14:07:05.000Z",
+      "url": "https://ats.rippling.com/bitwise-asset-management-inc/jobs/c109df85-6573-436c-a273-926b073804bd",
+      "postedAt": "2026-12-23T07:13:21.000Z",
       "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:103041751",
-      "title": "AMER Regional Marketing Manager",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4736191006",
-      "postedAt": "2026-12-15T14:07:04.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:103041755",
-      "title": "Sales Director, (Mexico and Central America)",
-      "company": "Fireblocks",
-      "companyLogo": "https://cdn.getro.com/companies/e1031f83-2432-4719-ad76-8b7be9be85a8-1761644501",
-      "location": "Mexico City, Mexico",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fireblocks/jobs/4734708006",
-      "postedAt": "2026-12-15T14:07:04.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:102999378",
-      "title": "Infrastructure Engineer",
-      "company": "Front Finance",
-      "companyLogo": "https://cdn.getro.com/companies/814d67d9-2958-40bf-872b-2f25c31d8fa9-1760923897",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/mesh/jobs/5509946008",
-      "postedAt": "2026-12-15T12:29:14.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:102823721",
-      "title": "Quantitative Researcher",
-      "company": "Monad",
-      "companyLogo": "https://cdn.getro.com/companies/ace09234-05e8-4e5f-9dcf-3227ffcd21c0-1768652147",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
-      "postedAt": "2026-12-12T14:41:06.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
-      }
-    },
-    {
-      "id": "galaxy-digital:102773401",
-      "title": "Group Treasury Manager",
-      "company": "Redotpay",
-      "companyLogo": "https://cdn.getro.com/companies/ffc5633f-a31d-454b-919d-767f91c4c7c0-1762825078",
-      "location": "hong kong",
-      "remote": false,
-      "url": "https://hk.linkedin.com/jobs/view/group-treasury-manager-at-redotpay-4500262035",
-      "postedAt": "2026-12-11T22:14:00.000Z",
-      "board": {
-        "id": "galaxy-digital",
-        "title": "Galaxy Digital"
+        "id": "electric-capital",
+        "title": "Electric Capital"
       }
     },
     {
@@ -1649,48 +1663,6 @@
       }
     },
     {
-      "id": "electric-capital:103369948",
-      "title": "Strategy & Operations Manager",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://jobs.solana.com/companies/coinflow-labs/jobs/103336742-strategy-operations-manager#content",
-      "postedAt": "2026-12-18T11:59:25.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:103207612",
-      "title": "Full Stack Engineer (L2)",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://jobs.solana.com/companies/coingecko/jobs/103152155-full-stack-engineer-l2#content",
-      "postedAt": "2026-12-17T09:56:31.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
-      "id": "electric-capital:103155691",
-      "title": "Talent Acquisition Partner",
-      "company": "Solana",
-      "companyLogo": "https://cdn.getro.com/companies/68f84bd7-d48a-4fb5-9f0a-3d41eebe3e81-1763516383",
-      "location": null,
-      "remote": false,
-      "url": "https://jobs.solana.com/companies/baton-corporation/jobs/103133098-talent-acquisition-partner#content",
-      "postedAt": "2026-12-16T13:37:47.000Z",
-      "board": {
-        "id": "electric-capital",
-        "title": "Electric Capital"
-      }
-    },
-    {
       "id": "digital-currency-group:52462689",
       "title": "General Interest",
       "company": "Yuma",
@@ -1705,420 +1677,490 @@
       }
     },
     {
-      "id": "digital-currency-group:103748873",
-      "title": "Creative Art Director",
-      "company": "eToro",
-      "companyLogo": "https://cdn.getro.com/companies/1f40484d-fc60-40cd-a86b-edb1aedd8203-1762220546",
-      "location": "Limassol, Cyprus",
+      "id": "digital-currency-group:103933960",
+      "title": "Compliance Associate, Enhanced Due Diligence",
+      "company": "Kraken",
+      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
+      "location": "Philippines",
       "remote": false,
-      "url": "https://www.etoro.com/about/careers/position/5074066101/",
-      "postedAt": "2026-12-22T10:45:43.000Z",
+      "url": "https://jobs.ashbyhq.com/kraken.com/bfd37c49-a17a-47a8-ad3e-32d202188a3d",
+      "postedAt": "2026-12-23T13:37:22.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "digital-currency-group:103740066",
-      "title": "Regional Manager, Customer Success",
-      "company": "Elliptic",
-      "companyLogo": "https://cdn.getro.com/companies/c177c2ce-56fb-4c6f-a2f5-008aaeac5045-1762134365",
-      "location": "Singapore",
+      "id": "digital-currency-group:103933963",
+      "title": "Compliance Associate, Enhanced Due Diligence",
+      "company": "Kraken",
+      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
+      "location": "Poland",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/elliptic/681dd2c2-23d7-4bec-abb9-7db65f7b3680",
-      "postedAt": "2026-12-22T10:23:11.000Z",
+      "url": "https://jobs.ashbyhq.com/kraken.com/380b291b-fa5f-4a4e-aac6-3b902e305d20",
+      "postedAt": "2026-12-23T13:37:22.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "digital-currency-group:103656075",
-      "title": "Anti-Financial Crime - Governance Lead",
-      "company": "Luno",
-      "companyLogo": "https://cdn.getro.com/companies/1f967d34-8f45-41f6-9429-2ca5f18d041f-1762134364",
-      "location": "South Africa",
+      "id": "digital-currency-group:103933954",
+      "title": "Enhanced Due Diligence Associate",
+      "company": "Kraken",
+      "companyLogo": "https://cdn.getro.com/companies/93a9809c-c56d-5a4a-b397-9500a794cc57-1746495613",
+      "location": "Brazil",
       "remote": false,
-      "url": "https://boards.greenhouse.io/luno/jobs/8506123",
-      "postedAt": "2026-12-21T15:52:19.000Z",
+      "url": "https://jobs.ashbyhq.com/kraken.com/acc30a56-5a4b-47d5-a2d1-7a5afdf8da97",
+      "postedAt": "2026-12-23T13:37:22.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "digital-currency-group:103653563",
-      "title": "Commercial Legal Intern",
-      "company": "Ledger",
-      "companyLogo": "https://cdn.getro.com/companies/5b5f64d1-45a8-4b25-99b4-e78dbc4bf3ee-1761730908",
-      "location": "Paris, France",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/ledger/387e4c6d-1697-4073-a18d-929dee252505",
-      "postedAt": "2026-12-21T15:48:02.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
-      "id": "digital-currency-group:103649096",
-      "title": "Application Security Architect",
-      "company": "eToro",
-      "companyLogo": "https://cdn.getro.com/companies/1f40484d-fc60-40cd-a86b-edb1aedd8203-1762220546",
-      "location": "Israel",
-      "remote": false,
-      "url": "https://www.etoro.com/about/careers/position/5073515101/",
-      "postedAt": "2026-12-21T15:29:52.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
-      "id": "digital-currency-group:103532705",
-      "title": "Senior Talent Acquisition Partner (6 Month Fixed Term)",
-      "company": "Circle",
-      "companyLogo": "https://cdn.getro.com/companies/142aa0b4-87aa-48d1-bbca-27a53e3a5bbb-1762134350",
-      "location": "Bengaluru, Karnataka, India",
-      "remote": false,
-      "url": "https://careers.circle.com/us/en/job/JR101253",
-      "postedAt": "2026-12-19T13:42:14.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
-      "id": "digital-currency-group:103459505",
-      "title": "Account Executive",
-      "company": "Nala",
-      "companyLogo": "https://cdn.getro.com/companies/7b43247b-1b9b-44e7-bbc0-d8f42112a7df-1761615864",
-      "location": "Dubai - United Arab Emirates",
-      "remote": false,
-      "url": "https://apply.workable.com/nalamoney/j/9DAA93A81F",
-      "postedAt": "2026-12-18T21:44:54.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
-      "id": "digital-currency-group:103453099",
-      "title": "Draw Analyst, Construction",
+      "id": "digital-currency-group:103924218",
+      "title": "Feasibility Analyst",
       "company": "Figure",
       "companyLogo": "https://cdn.getro.com/companies/c368cbf7-612c-4b26-b4c4-8f91e00c992c-1763256931",
       "location": "Remote",
       "remote": true,
-      "url": "https://boards.greenhouse.io/figure/jobs/8993326002",
-      "postedAt": "2026-12-18T21:14:05.000Z",
+      "url": "https://boards.greenhouse.io/figure/jobs/8993324002",
+      "postedAt": "2026-12-23T12:55:09.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "digital-currency-group:103451415",
-      "title": "Analista de Legales Jr - Contrato por tiempo determinado",
-      "company": "Ripio",
-      "companyLogo": "https://cdn.getro.com/companies/aec9f079-7057-4eae-b487-b5ccba226e8a-1761644468",
-      "location": null,
-      "remote": false,
-      "url": "https://jobs.ripio.com/jobs/8885534-analista-de-legales-jr-contrato-por-tiempo-determinado",
-      "postedAt": "2026-12-18T20:59:36.000Z",
+      "id": "digital-currency-group:103922900",
+      "title": "Senior Manager, Global Tax",
+      "company": "Chainalysis",
+      "companyLogo": "https://cdn.getro.com/companies/8fbc656e-121b-453d-8e6f-d3fe759a9634-1761788643",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/chainalysis-careers/5c8d4f59-662f-4d11-a204-c9f302c5e542",
+      "postedAt": "2026-12-23T12:51:50.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "digital-currency-group:103448485",
-      "title": "Product Marketer",
-      "company": "Coinflow Labs",
-      "companyLogo": "https://cdn.getro.com/companies/71d8c9b4-c8c8-4383-ae17-9320d744f698-1761183423",
-      "location": "Chicago, IL, USA",
+      "id": "digital-currency-group:103922897",
+      "title": "Senior Manager, Global Payroll",
+      "company": "Chainalysis",
+      "companyLogo": "https://cdn.getro.com/companies/8fbc656e-121b-453d-8e6f-d3fe759a9634-1761788643",
+      "location": "Texas, USA",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/Coinflow/abe0d49c-03e8-4b99-99d2-850561849187",
-      "postedAt": "2026-12-18T20:48:20.000Z",
+      "url": "https://jobs.ashbyhq.com/chainalysis-careers/844b46a8-a1c6-4b39-8a66-df395e1e88bb",
+      "postedAt": "2026-12-23T12:51:49.000Z",
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
       }
     },
     {
-      "id": "sv-angel:103813033",
-      "title": "Clinical Operations Associate",
-      "company": "Birches Health",
-      "companyLogo": "https://cdn.getro.com/companies/2b6dde42-146e-4ede-a377-a2439451b34d-1761701776",
-      "location": "New York, NY, USA",
+      "id": "digital-currency-group:103883638",
+      "title": "Legal Counsel, Commercial & Privacy",
+      "company": "Utila",
+      "companyLogo": "https://cdn.getro.com/companies/5dca1a69-7524-4b6f-885e-b20450f671c1-1760924318",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.comeet.com/jobs/utila/D9.00F/legal-counsel-commercial--privacy/62.676-CF.507",
+      "postedAt": "2026-12-23T11:30:11.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103865498",
+      "title": "Financial Crime Operations Specialist (AML)",
+      "company": "eToro",
+      "companyLogo": "https://cdn.getro.com/companies/1f40484d-fc60-40cd-a86b-edb1aedd8203-1762220546",
+      "location": "Cyprus",
       "remote": false,
-      "url": "https://dorian-puma-112.notion.site/Clinical-Operations-Associate-43e88e0cf9e5807d8b9eda83cca1a5e8?pvs=25",
-      "postedAt": "2026-12-22T13:09:13.000Z",
+      "url": "https://www.etoro.com/about/careers/position/5085376101/",
+      "postedAt": "2026-12-23T10:43:33.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103861589",
+      "title": "Marketing Lead",
+      "company": "Paradigm",
+      "companyLogo": "https://cdn.getro.com/companies/f2326e70-cc38-42b8-a867-95c01ab8729d-1761644511",
+      "location": "Singapore",
+      "remote": false,
+      "url": "https://careers.kula.ai/paradigm/71384",
+      "postedAt": "2026-12-23T10:29:09.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103861592",
+      "title": "Affiliate Marketing Lead",
+      "company": "Paradigm",
+      "companyLogo": "https://cdn.getro.com/companies/f2326e70-cc38-42b8-a867-95c01ab8729d-1761644511",
+      "location": "Singapore",
+      "remote": false,
+      "url": "https://careers.kula.ai/paradigm/71437",
+      "postedAt": "2026-12-23T10:29:09.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103861587",
+      "title": "Recruiting Lead",
+      "company": "Paradigm",
+      "companyLogo": "https://cdn.getro.com/companies/f2326e70-cc38-42b8-a867-95c01ab8729d-1761644511",
+      "location": "Singapore",
+      "remote": false,
+      "url": "https://careers.kula.ai/paradigm/71382",
+      "postedAt": "2026-12-23T10:29:08.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103859520",
+      "title": "GRC Security Analyst",
+      "company": "Sardine",
+      "companyLogo": "https://cdn.getro.com/companies/90665fee-f6cf-4188-b4ca-67403a0adb39-1760837505",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/sardine/641082af-8e20-498d-a646-4ec115ac5e6a",
+      "postedAt": "2026-12-23T10:25:41.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103859519",
+      "title": "IT Helpdesk Technician",
+      "company": "Sardine",
+      "companyLogo": "https://cdn.getro.com/companies/90665fee-f6cf-4188-b4ca-67403a0adb39-1760837505",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/sardine/bd0c47e6-4d8a-4c3e-84b4-d941dad09c08",
+      "postedAt": "2026-12-23T10:25:41.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103856367",
+      "title": "Field Engineering Technician, Connecticut (All Levels)",
+      "company": "Chef Robotics",
+      "companyLogo": "https://cdn.getro.com/companies/39513d70-9693-4277-b6e4-3fe8b1287da9-1760578558",
+      "location": "United States",
+      "remote": true,
+      "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDqELtq2VYek85MzXCCiKjkU",
+      "postedAt": "2026-12-23T10:12:33.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:103854340",
+      "title": "HR Senior Associate",
+      "company": "Durianpay",
+      "companyLogo": "https://cdn.getro.com/companies/2a553b28-012d-4912-9b33-97d331123eff-1762479412",
+      "location": "Jakarta, Indonesia",
+      "remote": false,
+      "url": "https://durianpay.kantorku.id/job/hr-senior-associate",
+      "postedAt": "2026-12-23T10:02:44.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "sv-angel:103921777",
+      "title": "Business Development Representative (Founding Team Wednesday-Sunday)",
+      "company": "Collective",
+      "companyLogo": "https://cdn.getro.com/companies/c2a01d29-f3fd-4ac8-aa2f-5122e9537d66-1760577298",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/collective/a092c247-d89d-4d02-8c04-a3ae62b1aac5",
+      "postedAt": "2026-12-23T12:47:17.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812067",
+      "id": "sv-angel:103921775",
+      "title": "Sales Manager (Founding Team Wednesday-Sunday)",
+      "company": "Collective",
+      "companyLogo": "https://cdn.getro.com/companies/c2a01d29-f3fd-4ac8-aa2f-5122e9537d66-1760577298",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/collective/fb23adab-83cd-4d62-9f4c-b0947f8178c2",
+      "postedAt": "2026-12-23T12:47:17.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103917634",
       "title": "Senior Technical Paid Media Manager",
-      "company": "Census",
-      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
-      "location": "Oakland, CA, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241078003",
-      "postedAt": "2026-12-22T13:04:03.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103812072",
-      "title": "Senior Technical Paid Media Manager",
-      "company": "Census",
-      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
-      "location": "Austin, TX, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241075003",
-      "postedAt": "2026-12-22T13:04:03.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103812070",
-      "title": "Senior Technical Paid Media Manager",
-      "company": "Census",
-      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
-      "location": "Denver, CO, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241062003",
-      "postedAt": "2026-12-22T13:04:03.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103812060",
-      "title": "Senior Performance Marketing Manager",
       "company": "Census",
       "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
       "location": "Philadelphia, PA, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241069003",
-      "postedAt": "2026-12-22T13:04:02.000Z",
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241085003",
+      "postedAt": "2026-12-23T12:39:30.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812063",
-      "title": "Senior Performance Marketing Manager",
+      "id": "sv-angel:103917629",
+      "title": "Marketing Engineer, Paid Media",
       "company": "Census",
       "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
       "location": "Oakland, CA, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241064003",
-      "postedAt": "2026-12-22T13:04:02.000Z",
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241814003",
+      "postedAt": "2026-12-23T12:39:30.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812065",
-      "title": "Senior Technical Paid Media Manager",
+      "id": "sv-angel:103917631",
+      "title": "Senior Systems Engineer",
       "company": "Census",
       "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
       "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241083003",
-      "postedAt": "2026-12-22T13:04:02.000Z",
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8237447003",
+      "postedAt": "2026-12-23T12:39:30.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812061",
-      "title": "Senior Performance Marketing Manager",
+      "id": "sv-angel:103917622",
+      "title": "Marketing Engineer, Paid Media",
       "company": "Census",
       "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
       "location": "Denver, CO, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8200478003",
-      "postedAt": "2026-12-22T13:04:02.000Z",
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241806003",
+      "postedAt": "2026-12-23T12:39:29.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812053",
-      "title": "Senior Performance Marketing Manager",
+      "id": "sv-angel:103917619",
+      "title": "Marketing Engineer, Paid Media",
+      "company": "Census",
+      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
+      "location": "New York, NY, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241816003",
+      "postedAt": "2026-12-23T12:39:29.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103917627",
+      "title": "Marketing Engineer, Paid Media",
+      "company": "Census",
+      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
+      "location": "Philadelphia, PA, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241811003",
+      "postedAt": "2026-12-23T12:39:29.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103917624",
+      "title": "Marketing Engineer, Paid Media",
       "company": "Census",
       "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
       "location": "Austin, TX, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241066003",
-      "postedAt": "2026-12-22T13:04:01.000Z",
+      "url": "https://boards.greenhouse.io/fivetran/jobs/8241809003",
+      "postedAt": "2026-12-23T12:39:29.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103812057",
-      "title": "Senior Performance Marketing Manager",
-      "company": "Census",
-      "companyLogo": "https://cdn.getro.com/companies/b39d9ccd-4a01-477e-9e91-395eb869ae08-1762220305",
+      "id": "sv-angel:103915964",
+      "title": "Senior Events & Field Marketing Manager, East Coast",
+      "company": "Lightning AI",
+      "companyLogo": "https://cdn.getro.com/companies/0698100c-015c-485f-8518-11ba1677420c-1763256963",
       "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/fivetran/jobs/8241072003",
-      "postedAt": "2026-12-22T13:04:01.000Z",
+      "url": "https://boards.greenhouse.io/lightningai/jobs/8238543003",
+      "postedAt": "2026-12-23T12:37:39.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
       }
     },
     {
-      "id": "sv-angel:103811576",
-      "title": "Product Support Senior Associate",
-      "company": "Ethos Life",
-      "companyLogo": "https://cdn.getro.com/companies/796491ff-824f-450f-81e1-7acb842ca8a9-1761529305",
-      "location": "Bengaluru, Karnataka, India",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/ethoslife/jobs/8990189002",
-      "postedAt": "2026-12-22T13:03:06.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103811134",
-      "title": "Deployment Strategist - South Korea",
-      "company": "ElevenLabs",
-      "companyLogo": "https://cdn.getro.com/companies/028a629b-21ff-5be4-b9da-c7d8d86e5e84",
-      "location": "Korea",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/cfcb55a7-17ce-43b5-ad4e-2111adff393a",
-      "postedAt": "2026-12-22T13:02:09.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103809339",
-      "title": "Staff Product Manager",
-      "company": "Zocdoc",
-      "companyLogo": "https://cdn.getro.com/companies/be521e30-6e3e-417c-990d-16ba0e65fc96-1761529210",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/zocdoc/jobs/8498208",
-      "postedAt": "2026-12-22T12:56:49.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103809340",
-      "title": "Trainer, Customer Experience",
-      "company": "Zocdoc",
-      "companyLogo": "https://cdn.getro.com/companies/be521e30-6e3e-417c-990d-16ba0e65fc96-1761529210",
-      "location": "Pune, Maharashtra, India",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/zocdoc/jobs/8495222",
-      "postedAt": "2026-12-22T12:56:49.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103809337",
-      "title": "Account Executive, SMB",
-      "company": "Zocdoc",
-      "companyLogo": "https://cdn.getro.com/companies/be521e30-6e3e-417c-990d-16ba0e65fc96-1761529210",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/zocdoc/jobs/8502263",
-      "postedAt": "2026-12-22T12:56:48.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103797174",
-      "title": "Sr. Technical Customer Success Manager - Health Plans",
-      "company": "Ribbon Health",
-      "companyLogo": "https://cdn.getro.com/companies/1d456518-09c3-4356-9c4e-25fe721bd81b-1760406128",
-      "location": "United States",
-      "remote": true,
-      "url": "https://jobs.lever.co/h1/d5255bac-3890-4d56-81d4-ea790f228871",
-      "postedAt": "2026-12-22T12:28:58.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103784453",
-      "title": "Sr. Commission Analyst",
-      "company": "Xata.io",
-      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/clickhouse/f6b9608e-6f42-4d0a-8a90-2cf7cc669e9b",
-      "postedAt": "2026-12-22T12:05:23.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103784450",
-      "title": "GTM Data Lead",
-      "company": "Xata.io",
-      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/clickhouse/ee2aa455-86fb-4bb5-9686-7dec004fabac",
-      "postedAt": "2026-12-22T12:05:23.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103784441",
-      "title": "Marketing Data Lead",
-      "company": "Xata.io",
-      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/clickhouse/c98f0562-9232-48f2-8b51-b7e4bcc2a97b",
-      "postedAt": "2026-12-22T12:05:22.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:103779783",
-      "title": "Product Marketing Manager, Developer GTM",
-      "company": "Together AI",
-      "companyLogo": "https://cdn.getro.com/companies/44ed4c43-f71e-496f-bccc-2ad94ac8dd1d-1761269873",
+      "id": "sv-angel:103910119",
+      "title": "Brand Designer (Contract)",
+      "company": "HeyGen",
+      "companyLogo": "https://cdn.getro.com/companies/e252d3f2-4ab9-5d57-9e23-7f8a0321fc59-1748741814",
       "location": "San Francisco, CA, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/togetherai/jobs/5332860007",
-      "postedAt": "2026-12-22T11:55:42.000Z",
+      "url": "https://boards.greenhouse.io/heygen/jobs/5335151007",
+      "postedAt": "2026-12-23T12:27:54.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103897419",
+      "title": "Corporate Development",
+      "company": "ElevenLabs",
+      "companyLogo": "https://cdn.getro.com/companies/028a629b-21ff-5be4-b9da-c7d8d86e5e84",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1",
+      "postedAt": "2026-12-23T12:04:14.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103891635",
+      "title": "Senior Campaign Manager, Thought Leadership",
+      "company": "Garner Health",
+      "companyLogo": "https://cdn.getro.com/companies/32161716-d25c-40c0-9c29-ce1c9959184c-1761298969",
+      "location": "New York, NY, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/garnerhealth/jobs/6304131004",
+      "postedAt": "2026-12-23T11:51:41.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103891543",
+      "title": "Engineering Manager - Platform",
+      "company": "WorkOS",
+      "companyLogo": "https://cdn.getro.com/companies/02a354de-887e-4a1f-95a7-7475a6f853f9-1760577704",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/workos/c2cfbf42-0f2f-4a19-a45f-59182a45cb43",
+      "postedAt": "2026-12-23T11:51:14.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103891540",
+      "title": "Engineering Manager - Developer Productivity",
+      "company": "WorkOS",
+      "companyLogo": "https://cdn.getro.com/companies/02a354de-887e-4a1f-95a7-7475a6f853f9-1760577704",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/workos/e44f49e1-3f33-4c0f-9e32-6b1685264c9e",
+      "postedAt": "2026-12-23T11:51:14.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103889994",
+      "title": "Senior Product Designer",
+      "company": "Point",
+      "companyLogo": "https://cdn.getro.com/companies/31a71e9a-35ac-4eb2-a44c-0dd41cf8b5db-1763256937",
+      "location": "United States",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/pointdigitalfinance/jobs/8994181002",
+      "postedAt": "2026-12-23T11:48:04.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103887650",
+      "title": "Senior Product Designer",
+      "company": "Point",
+      "companyLogo": "https://cdn.getro.com/companies/31a71e9a-35ac-4eb2-a44c-0dd41cf8b5db-1763256937",
+      "location": "United States",
+      "remote": false,
+      "url": "https://point.com/careers/job/senior-product-designer-8994181002",
+      "postedAt": "2026-12-23T11:40:45.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103877493",
+      "title": "Solutions Architect - Israel",
+      "company": "Xata.io",
+      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/clickhouse/15790e5e-d4b3-4d7f-942e-0ddf64b94e2c",
+      "postedAt": "2026-12-23T11:18:00.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103877484",
+      "title": "Solutions Architect - Spain",
+      "company": "Xata.io",
+      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296",
+      "postedAt": "2026-12-23T11:17:59.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:103877467",
+      "title": "Senior Manager, Solution Architecture - SEMEA and Israel",
+      "company": "Xata.io",
+      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
+      "location": null,
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/clickhouse/b3e1ff90-2e09-4dce-a426-d60c72f564c4",
+      "postedAt": "2026-12-23T11:17:59.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
@@ -2405,11 +2447,25 @@
       }
     },
     {
+      "id": "coinbase-ventures:103893144",
+      "title": "BD Lead - Tokenised Markets",
+      "company": "WalletConnect",
+      "companyLogo": "https://cdn.getro.com/companies/0119fa49-54b8-4d1d-ae45-f1f2b5328123-1769823995",
+      "location": "Netherlands",
+      "remote": false,
+      "url": "https://apply.workable.com/walletconnect/j/D121323B18",
+      "postedAt": "2026-12-23T11:54:19.000Z",
+      "board": {
+        "id": "coinbase-ventures",
+        "title": "Coinbase Ventures"
+      }
+    },
+    {
       "id": "coinbase-ventures:103674878",
-      "title": "Head of Banking - Europe/APAC",
+      "title": "Head of Banking- UK & Europe",
       "company": "BVNK",
       "companyLogo": "https://cdn.getro.com/companies/79326e71-e4a9-4335-aa58-0e69d1fb7ccf-1766108126",
-      "location": "New York, NY, USA",
+      "location": "London, UK",
       "remote": false,
       "url": "https://boards.greenhouse.io/bvnk/jobs/5040704101",
       "postedAt": "2026-12-21T16:58:32.000Z",
@@ -2587,28 +2643,14 @@
       }
     },
     {
-      "id": "coinbase-ventures:103084134",
-      "title": "Product Manager, Credit",
-      "company": "Gauntlet",
-      "companyLogo": "https://cdn.getro.com/companies/e6017d6e-fa06-44d4-871a-1ffdfcfe9275-1761960966",
-      "location": "San Francisco, CA, USA",
+      "id": "dragonfly-capital:103921435",
+      "title": "Forward Deployed Engineer",
+      "company": "Mesh",
+      "companyLogo": "https://cdn.getro.com/companies/a8ff9377-afc9-4497-83bd-e325e7f4cc88-1768509113",
+      "location": "Remote",
       "remote": true,
-      "url": "https://jobs.lever.co/gauntlet/2f8dd694-9f5a-499d-8a4b-123d2da5a2f0",
-      "postedAt": "2026-12-16T11:16:01.000Z",
-      "board": {
-        "id": "coinbase-ventures",
-        "title": "Coinbase Ventures"
-      }
-    },
-    {
-      "id": "dragonfly-capital:103790039",
-      "title": "Senior Legal Counsel",
-      "company": "Bybit",
-      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Brazil",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5085154101",
-      "postedAt": "2026-12-22T12:16:38.000Z",
+      "url": "https://boards.greenhouse.io/mesh/jobs/5518287008",
+      "postedAt": "2026-12-23T12:46:01.000Z",
       "board": {
         "id": "dragonfly-capital",
         "title": "Dragonfly Capital"
@@ -2629,14 +2671,14 @@
       }
     },
     {
-      "id": "dragonfly-capital:103790017",
-      "title": "Legal Counsel (Generalist)",
+      "id": "dragonfly-capital:103790039",
+      "title": "Senior Legal Counsel",
       "company": "Bybit",
       "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Vienna, Austria",
+      "location": "Brazil",
       "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5085938101",
-      "postedAt": "2026-12-22T12:16:37.000Z",
+      "url": "https://boards.greenhouse.io/bybit/jobs/5085154101",
+      "postedAt": "2026-12-22T12:16:38.000Z",
       "board": {
         "id": "dragonfly-capital",
         "title": "Dragonfly Capital"
@@ -2664,6 +2706,20 @@
       "location": "Dubai - United Arab Emirates",
       "remote": false,
       "url": "https://boards.greenhouse.io/bybit/jobs/5048093101",
+      "postedAt": "2026-12-22T12:16:37.000Z",
+      "board": {
+        "id": "dragonfly-capital",
+        "title": "Dragonfly Capital"
+      }
+    },
+    {
+      "id": "dragonfly-capital:103790017",
+      "title": "Legal Counsel (Generalist)",
+      "company": "Bybit",
+      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
+      "location": "Vienna, Austria",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/bybit/jobs/5085938101",
       "postedAt": "2026-12-22T12:16:37.000Z",
       "board": {
         "id": "dragonfly-capital",
@@ -2713,59 +2769,31 @@
       }
     },
     {
-      "id": "dragonfly-capital:103630706",
-      "title": "Compliance Specialist",
-      "company": "Bybit",
-      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Istanbul, İstanbul, Turkey",
+      "id": "variant-fund:103852386",
+      "title": "CFO Associate",
+      "company": "Augustus",
+      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
+      "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5078873101",
-      "postedAt": "2026-12-21T14:08:21.000Z",
+      "url": "https://www.linkedin.com/jobs/view/cfo-associate-at-augustus-4504898759",
+      "postedAt": "2026-12-23T09:49:54.000Z",
       "board": {
-        "id": "dragonfly-capital",
-        "title": "Dragonfly Capital"
+        "id": "variant-fund",
+        "title": "Variant Fund"
       }
     },
     {
-      "id": "dragonfly-capital:103565348",
-      "title": "Protocol Engineer",
-      "company": "August (Prev. Fractal)",
-      "companyLogo": "https://cdn.getro.com/companies/1dd1046b-4353-4e69-9dbb-3984f15f6d6a-1769996452",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.gem.com/augustdigital",
-      "postedAt": "2026-12-21T05:27:44.000Z",
-      "board": {
-        "id": "dragonfly-capital",
-        "title": "Dragonfly Capital"
-      }
-    },
-    {
-      "id": "dragonfly-capital:103543475",
-      "title": "Senior HR Systems Manager",
-      "company": "Bybit",
-      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Kuala Lumpur, Malaysia",
+      "id": "variant-fund:103852387",
+      "title": "Operations",
+      "company": "Augustus",
+      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
+      "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5085156101",
-      "postedAt": "2026-12-20T10:25:59.000Z",
+      "url": "https://www.linkedin.com/jobs/view/operations-at-augustus-4443375867",
+      "postedAt": "2026-12-23T09:49:54.000Z",
       "board": {
-        "id": "dragonfly-capital",
-        "title": "Dragonfly Capital"
-      }
-    },
-    {
-      "id": "dragonfly-capital:103543472",
-      "title": "Head of Physical Security",
-      "company": "Bybit",
-      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Dubai - United Arab Emirates",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5085157101",
-      "postedAt": "2026-12-20T10:25:57.000Z",
-      "board": {
-        "id": "dragonfly-capital",
-        "title": "Dragonfly Capital"
+        "id": "variant-fund",
+        "title": "Variant Fund"
       }
     },
     {
@@ -2909,20 +2937,6 @@
       }
     },
     {
-      "id": "variant-fund:103065815",
-      "title": "Operations LeadNew York CityFull TimeOperations",
-      "company": "Augustus",
-      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Augustus/2440f2ea-8fd6-42da-b8c3-8d0dc834253e",
-      "postedAt": "2026-12-16T08:07:04.000Z",
-      "board": {
-        "id": "variant-fund",
-        "title": "Variant Fund"
-      }
-    },
-    {
       "id": "variant-fund:103065816",
       "title": "Counterparty/Credit Risk ManagerNew York CityFull TimeRisk",
       "company": "Augustus",
@@ -2937,6 +2951,20 @@
       }
     },
     {
+      "id": "variant-fund:103065815",
+      "title": "OperationsNew York CityFull TimeOperations",
+      "company": "Augustus",
+      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
+      "location": "New York, NY, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/Augustus/2440f2ea-8fd6-42da-b8c3-8d0dc834253e",
+      "postedAt": "2026-12-16T08:07:04.000Z",
+      "board": {
+        "id": "variant-fund",
+        "title": "Variant Fund"
+      }
+    },
+    {
       "id": "variant-fund:103065810",
       "title": "Platform EngineerBerlinFull TimeEngineering",
       "company": "Augustus",
@@ -2944,48 +2972,6 @@
       "location": "Berlin, Germany",
       "remote": false,
       "url": "https://jobs.ashbyhq.com/Augustus/df22e3d2-da6e-4abf-9930-28e6e119fb4b",
-      "postedAt": "2026-12-16T08:07:03.000Z",
-      "board": {
-        "id": "variant-fund",
-        "title": "Variant Fund"
-      }
-    },
-    {
-      "id": "variant-fund:103065811",
-      "title": "Product EngineerBerlinFull TimeEngineering",
-      "company": "Augustus",
-      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
-      "location": "Berlin, Germany",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Augustus/8051fd72-451d-4f29-8aa5-3953031ecab0",
-      "postedAt": "2026-12-16T08:07:03.000Z",
-      "board": {
-        "id": "variant-fund",
-        "title": "Variant Fund"
-      }
-    },
-    {
-      "id": "variant-fund:103065812",
-      "title": "Security EngineerBerlinFull TimeEngineering",
-      "company": "Augustus",
-      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
-      "location": "Berlin, Germany",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Augustus/7fde47f8-af18-4c2e-97f3-b2161d89b230",
-      "postedAt": "2026-12-16T08:07:03.000Z",
-      "board": {
-        "id": "variant-fund",
-        "title": "Variant Fund"
-      }
-    },
-    {
-      "id": "variant-fund:103065813",
-      "title": "GrowthBerlinFull TimeGrowth",
-      "company": "Augustus",
-      "companyLogo": "https://cdn.getro.com/companies/cc6a3250-4fbd-4629-95c6-20567ce779f4-1784809084",
-      "location": "Berlin, Germany",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/Augustus/9e669d09-657f-4722-9ee9-d9cd8af1dbf5",
       "postedAt": "2026-12-16T08:07:03.000Z",
       "board": {
         "id": "variant-fund",
@@ -3217,14 +3203,14 @@
       }
     },
     {
-      "id": "blockchain-capital:103462000",
-      "title": "Staff Security Engineer, Product Security",
-      "company": "Ripple",
-      "companyLogo": "https://cdn.getro.com/companies/e687dfdb-a405-4833-bc24-8a3a92ee51e3-1761788645",
-      "location": "New York, NY, USA",
+      "id": "blockchain-capital:103532705",
+      "title": "Senior Talent Acquisition Partner (6 Month Fixed Term)",
+      "company": "Circle",
+      "companyLogo": "https://cdn.getro.com/companies/142aa0b4-87aa-48d1-bbca-27a53e3a5bbb-1762134350",
+      "location": "Bengaluru, Karnataka, India",
       "remote": false,
-      "url": "https://boards.greenhouse.io/ripple/jobs/8498696",
-      "postedAt": "2026-12-18T21:51:03.000Z",
+      "url": "https://careers.circle.com/us/en/job/JR101253",
+      "postedAt": "2026-12-19T13:42:14.000Z",
       "board": {
         "id": "blockchain-capital",
         "title": "Blockchain Capital"
@@ -3238,6 +3224,20 @@
       "location": "United States",
       "remote": false,
       "url": "https://boards.greenhouse.io/ripple/jobs/8498684",
+      "postedAt": "2026-12-18T21:51:03.000Z",
+      "board": {
+        "id": "blockchain-capital",
+        "title": "Blockchain Capital"
+      }
+    },
+    {
+      "id": "blockchain-capital:103462000",
+      "title": "Staff Security Engineer, Product Security",
+      "company": "Ripple",
+      "companyLogo": "https://cdn.getro.com/companies/e687dfdb-a405-4833-bc24-8a3a92ee51e3-1761788645",
+      "location": "New York, NY, USA",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/ripple/jobs/8498696",
       "postedAt": "2026-12-18T21:51:03.000Z",
       "board": {
         "id": "blockchain-capital",
@@ -3267,62 +3267,6 @@
       "remote": false,
       "url": "https://boards.greenhouse.io/ripple/jobs/8498692",
       "postedAt": "2026-12-18T21:51:02.000Z",
-      "board": {
-        "id": "blockchain-capital",
-        "title": "Blockchain Capital"
-      }
-    },
-    {
-      "id": "blockchain-capital:103407516",
-      "title": "Event Marketing Lead",
-      "company": "Paxos",
-      "companyLogo": "https://cdn.getro.com/companies/3efc381b-e113-4844-aa48-90f4289ea5f1-1761875131",
-      "location": "United States",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/paxos/5a3c2b03-311d-4735-bbf5-ecabc4ba2c8f",
-      "postedAt": "2026-12-18T14:35:20.000Z",
-      "board": {
-        "id": "blockchain-capital",
-        "title": "Blockchain Capital"
-      }
-    },
-    {
-      "id": "blockchain-capital:103304155",
-      "title": "Staff Software Engineer - Trust Platform",
-      "company": "Ripple",
-      "companyLogo": "https://cdn.getro.com/companies/e687dfdb-a405-4833-bc24-8a3a92ee51e3-1761788645",
-      "location": "United States",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/ripple/jobs/8495698",
-      "postedAt": "2026-12-17T13:54:03.000Z",
-      "board": {
-        "id": "blockchain-capital",
-        "title": "Blockchain Capital"
-      }
-    },
-    {
-      "id": "blockchain-capital:103231866",
-      "title": "Principal Product Manager",
-      "company": "Circle",
-      "companyLogo": "https://cdn.getro.com/companies/142aa0b4-87aa-48d1-bbca-27a53e3a5bbb-1762134350",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://careers.circle.com/us/en/job/JR101221",
-      "postedAt": "2026-12-17T11:12:53.000Z",
-      "board": {
-        "id": "blockchain-capital",
-        "title": "Blockchain Capital"
-      }
-    },
-    {
-      "id": "blockchain-capital:103229205",
-      "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
-      "company": "Coinbase",
-      "companyLogo": "https://cdn.getro.com/companies/b6e4e919-a7aa-4c87-9045-88899c951faf-1762134364",
-      "location": "United States",
-      "remote": true,
-      "url": "https://boards.greenhouse.io/coinbase/jobs/8314303",
-      "postedAt": "2026-12-17T11:03:17.000Z",
       "board": {
         "id": "blockchain-capital",
         "title": "Blockchain Capital"
@@ -3435,20 +3379,6 @@
       "remote": false,
       "url": "https://jobs.lever.co/offchainlabs/f1bdaa60-2368-4d5d-a5d3-412b038be6d3",
       "postedAt": "2026-11-20T12:05:09.000Z",
-      "board": {
-        "id": "spartan-group",
-        "title": "Spartan Group"
-      }
-    },
-    {
-      "id": "spartan-group:100155474",
-      "title": "Business Development Lead (Trading)",
-      "company": "Optimum",
-      "companyLogo": "https://cdn.getro.com/companies/f1ce7899-93c1-52f6-9bf8-d06940712cba-1744805925",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/optimum/adbb27a2-554e-47a6-a330-d0ac534adc62",
-      "postedAt": "2026-11-18T12:22:45.000Z",
       "board": {
         "id": "spartan-group",
         "title": "Spartan Group"
@@ -3609,252 +3539,280 @@
       }
     },
     {
-      "id": "foundation-capital:103788919",
-      "title": "Assistant Financial Accountant",
-      "company": "HipDot",
-      "companyLogo": "https://cdn.getro.com/companies/e49b8cce-eca2-58d5-a823-a82fe2ed7065-1749001162",
-      "location": "coventry, uk",
+      "id": "spartan-group:97467281",
+      "title": "AI Application Sales Partner -Agentese project",
+      "company": "Manta Network",
+      "companyLogo": "https://cdn.getro.com/companies/c7070e14-1243-4331-b86e-2d339abeb5ac-1761644604",
+      "location": null,
       "remote": false,
-      "url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oGXfBfwd",
-      "postedAt": "2026-12-22T12:14:03.000Z",
+      "url": "https://app.notion.com/p/mantanetwork/AI-Application-Sales-Partner-Agentese-project-35939215f4ca81e9ac2efccb9ad25cc5?pvs=25",
+      "postedAt": "2026-10-20T00:23:40.000Z",
       "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
+        "id": "spartan-group",
+        "title": "Spartan Group"
       }
     },
     {
-      "id": "foundation-capital:103780436",
-      "title": "Account Based Marketing Manager",
-      "company": "Cohesity",
-      "companyLogo": "https://cdn.getro.com/companies/5955a969-b559-4a71-95ce-39ead0cca556-1762047458\n",
-      "location": "Colorado, USA",
+      "id": "foundation-capital:103931687",
+      "title": "Director, Product Marketing",
+      "company": "NextRoll",
+      "companyLogo": "https://cdn.getro.com/companies/3f997497-6fa9-4a9a-b1b4-56da56a025b0-1761012695",
+      "location": "Remote",
       "remote": true,
-      "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/USA---Colorado---Remote/Account-Based-Marketing-Specialist_R04847",
-      "postedAt": "2026-12-22T11:56:37.000Z",
+      "url": "https://boards.greenhouse.io/nextroll/jobs/8987136002",
+      "postedAt": "2026-12-23T13:29:46.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103770000",
-      "title": "Staff Backend Engineer",
-      "company": "Turing",
-      "companyLogo": "https://cdn.getro.com/companies/803ee752-bf99-4529-ab98-b8b3a8dffaab-1761012720",
+      "id": "foundation-capital:103890394",
+      "title": "Associate Finance (Reconciliation)",
+      "company": "Branch International",
+      "companyLogo": "https://cdn.getro.com/companies/d496b51a-34b9-42d0-a030-1493c4afd4f3-1761788447",
       "location": "Mumbai, Maharashtra, India",
       "remote": false,
-      "url": "https://careers.turing.com/job/6301875004",
-      "postedAt": "2026-12-22T11:41:35.000Z",
+      "url": "https://branchinternational.applytojob.com/apply/0KYtkzFIXP/Associate-Finance-Reconciliation",
+      "postedAt": "2026-12-23T11:49:40.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103770002",
-      "title": "Technical Delivery Manager",
-      "company": "Turing",
-      "companyLogo": "https://cdn.getro.com/companies/803ee752-bf99-4529-ab98-b8b3a8dffaab-1761012720",
+      "id": "foundation-capital:103890396",
+      "title": "Associate Finance (Taxation)",
+      "company": "Branch International",
+      "companyLogo": "https://cdn.getro.com/companies/d496b51a-34b9-42d0-a030-1493c4afd4f3-1761788447",
       "location": "Mumbai, Maharashtra, India",
       "remote": false,
-      "url": "https://careers.turing.com/job/6301692004",
-      "postedAt": "2026-12-22T11:41:35.000Z",
+      "url": "https://branchinternational.applytojob.com/apply/lVTvesXY8h/Associate-Finance-Taxation",
+      "postedAt": "2026-12-23T11:49:40.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103768504",
-      "title": "Director of Product, Self-Service Neocloud",
-      "company": "Cerebras",
-      "companyLogo": "https://cdn.getro.com/companies/06009b24-8d16-49e8-9b24-7d65e57955bd-1761012603",
-      "location": "Sunnyvale, CA, USA",
+      "id": "foundation-capital:103890392",
+      "title": "Associate Treasury",
+      "company": "Branch International",
+      "companyLogo": "https://cdn.getro.com/companies/d496b51a-34b9-42d0-a030-1493c4afd4f3-1761788447",
+      "location": "India",
       "remote": false,
-      "url": "https://jobs.ashbyhq.com/cerebras/9cbc404d-6da2-4e08-8028-950d842d6abc",
-      "postedAt": "2026-12-22T11:38:55.000Z",
+      "url": "https://branchinternational.applytojob.com/apply/SeV7gj7Vek/Associate-Treasury",
+      "postedAt": "2026-12-23T11:49:40.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103761441",
-      "title": "Backend Engineer - Execution & Insights",
-      "company": "Loft Orbital",
-      "companyLogo": "https://cdn.getro.com/companies/b3888bd9-0710-4c6b-b3ed-edc71c8d30e9-1764812363",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d",
-      "postedAt": "2026-12-22T11:24:35.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103761438",
-      "title": "Backend Engineer - Execution & Insights",
-      "company": "Loft Orbital",
-      "companyLogo": "https://cdn.getro.com/companies/b3888bd9-0710-4c6b-b3ed-edc71c8d30e9-1764812363",
-      "location": "Golden, CO, USA",
-      "remote": false,
-      "url": "https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c",
-      "postedAt": "2026-12-22T11:24:35.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103761444",
-      "title": "Backend Engineer - Execution & Insights",
-      "company": "Loft Orbital",
-      "companyLogo": "https://cdn.getro.com/companies/b3888bd9-0710-4c6b-b3ed-edc71c8d30e9-1764812363",
-      "location": "Occitanie, France",
-      "remote": false,
-      "url": "https://jobs.lever.co/loftorbital/6e9bde06-9994-43a1-bc8d-01cb5d82855e",
-      "postedAt": "2026-12-22T11:24:35.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103758879",
-      "title": "Founding Product Manager at Carenostics",
-      "company": "Chord Commerce",
-      "companyLogo": "https://cdn.getro.com/companies/fc2ffe63-99d0-438c-9d21-8468738febfc-1767921913",
-      "location": "United States",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/m13/2b9eee68-11b8-4683-88c8-bd7b22ce7ef5",
-      "postedAt": "2026-12-22T11:19:15.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103736200",
-      "title": "Founding Deployment Strategist",
-      "company": "Hobbes",
-      "companyLogo": "https://cdn.getro.com/companies/00894747-0d6d-46cf-93a5-e6c54837058f-1793448945",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/hobbes/dcebe1ca-6832-4eb3-afe5-1556384b24e5",
-      "postedAt": "2026-12-22T10:10:37.000Z",
-      "board": {
-        "id": "foundation-capital",
-        "title": "Foundation Capital"
-      }
-    },
-    {
-      "id": "foundation-capital:103728861",
-      "title": "(Junior) B2B Marketing AI Agent Operator (m/w/d)",
+      "id": "foundation-capital:103888386",
+      "title": "Werkstudent (m/w/d) Global Hiring Solutions",
       "company": "Mya Systems",
       "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
       "location": "Düsseldorf, Germany",
       "remote": false,
-      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168458110",
-      "postedAt": "2026-12-22T09:32:02.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168491394",
+      "postedAt": "2026-12-23T11:42:48.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103728862",
-      "title": "(Junior) Sales Marketing Manager (m/w/d)",
+      "id": "foundation-capital:103888369",
+      "title": "Manager - Commercial Finance & Sales Compensation",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Tampa, FL, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610479",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888368",
+      "title": "Manager - Commercial Finance & Sales Compensation",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Denver, CO, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610104",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888371",
+      "title": "Enterprise Sales Account Executive II",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "St Louis Park, MN, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610009",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888374",
+      "title": "Enterprise Sales Account Executive II",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Tampa, FL, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168609449",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888376",
+      "title": "Enterprise Sales Account Executive II",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Denver, CO, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168609329",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888380",
+      "title": "Enterprise Sales Account Executive II",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Scottsdale, AZ, USA",
+      "remote": false,
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168605830",
+      "postedAt": "2026-12-23T11:42:47.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103888382",
+      "title": "Werkstudent (m/w/d) Internationaler Sales",
       "company": "Mya Systems",
       "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
       "location": "Düsseldorf, Germany",
       "remote": false,
-      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168458209",
-      "postedAt": "2026-12-22T09:32:02.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168490192",
+      "postedAt": "2026-12-23T11:42:47.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103728858",
-      "title": "Workplace Experience Specialist (m/w/d)",
+      "id": "foundation-capital:103888378",
+      "title": "Enterprise Sales Account Executive II",
       "company": "Mya Systems",
       "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
-      "location": "Vienna, Austria",
+      "location": "Nashville, TN, USA",
       "remote": false,
-      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168463565",
-      "postedAt": "2026-12-22T09:32:01.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168609199",
+      "postedAt": "2026-12-23T11:42:47.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103728859",
-      "title": "Office & Travel Manager:in (m/w/d)",
+      "id": "foundation-capital:103888335",
+      "title": "Manager - Commercial Finance & Sales Compensation",
       "company": "Mya Systems",
       "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
-      "location": "Vienna, Austria",
+      "location": "Nashville, TN, USA",
       "remote": false,
-      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168462054",
-      "postedAt": "2026-12-22T09:32:01.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610849",
+      "postedAt": "2026-12-23T11:42:38.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103728857",
-      "title": "Account Manager:in (m/w/d) für digitale Produkte",
+      "id": "foundation-capital:103888333",
+      "title": "Manager - Commercial Finance & Sales Compensation",
       "company": "Mya Systems",
       "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
-      "location": "Vienna, Austria",
+      "location": "Scottsdale, AZ, USA",
       "remote": false,
-      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168463801",
-      "postedAt": "2026-12-22T09:31:59.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610747",
+      "postedAt": "2026-12-23T11:42:37.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103665663",
-      "title": "Accounts Payable Specialist (Contract - 1 Year)",
-      "company": "Eightfold",
-      "companyLogo": "https://cdn.getro.com/companies/11694eb4-805b-4f66-a6a5-f79662713bab-1760406126",
-      "location": "Bengaluru, Karnataka, India",
+      "id": "foundation-capital:103888330",
+      "title": "Manager - Commercial Finance & Sales Compensation",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "St Louis Park, MN, USA",
       "remote": false,
-      "url": "https://app.eightfold.ai/careers/job/68765747965",
-      "postedAt": "2026-12-21T16:30:40.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168610720",
+      "postedAt": "2026-12-23T11:42:37.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103665660",
-      "title": "General Ledger Accountant (Contract - 1 Year)",
-      "company": "Eightfold",
-      "companyLogo": "https://cdn.getro.com/companies/11694eb4-805b-4f66-a6a5-f79662713bab-1760406126",
-      "location": "Bengaluru, Karnataka, India",
+      "id": "foundation-capital:103888328",
+      "title": "Manager - Commercial Finance & Sales Compensation",
+      "company": "Mya Systems",
+      "companyLogo": "https://cdn.getro.com/companies/40e39439-97a2-41dd-964b-299ad47b5057-1763084457",
+      "location": "Lebanon, NH, USA",
       "remote": false,
-      "url": "https://app.eightfold.ai/careers/job/68765748388",
-      "postedAt": "2026-12-21T16:30:38.000Z",
+      "url": "https://jobs.smartrecruiters.com/StepStoneGroup/744000168611409",
+      "postedAt": "2026-12-23T11:42:37.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
       }
     },
     {
-      "id": "foundation-capital:103661970",
-      "title": "Assistant Financial Accountant",
-      "company": "HipDot",
-      "companyLogo": "https://cdn.getro.com/companies/e49b8cce-eca2-58d5-a823-a82fe2ed7065-1749001162",
-      "location": "coventry, uk",
+      "id": "foundation-capital:103870150",
+      "title": "Executive Assistant & Admin Operations Manager",
+      "company": "Sedric.ai",
+      "companyLogo": "https://cdn.getro.com/companies/d166822e-8e00-44e9-8a84-ad498add6da1-1769046222",
+      "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://jobs.jobvite.com/funko/job/oGXfBfwd",
-      "postedAt": "2026-12-21T16:16:02.000Z",
+      "url": "https://www.comeet.com/jobs/sedric/0A.00F/executive-assistant--admin-operations-manager/56.77D",
+      "postedAt": "2026-12-23T11:00:35.000Z",
+      "board": {
+        "id": "foundation-capital",
+        "title": "Foundation Capital"
+      }
+    },
+    {
+      "id": "foundation-capital:103866432",
+      "title": "Manufacturing Software Engineer",
+      "company": "Loft Orbital",
+      "companyLogo": "https://cdn.getro.com/companies/b3888bd9-0710-4c6b-b3ed-edc71c8d30e9-1764812363",
+      "location": "Abu Dhabi - United Arab Emirates",
+      "remote": false,
+      "url": "https://jobs.lever.co/loftorbital/06a19e04-93a6-45ce-9f7f-ee6319e49b81",
+      "postedAt": "2026-12-23T10:47:50.000Z",
       "board": {
         "id": "foundation-capital",
         "title": "Foundation Capital"
@@ -4141,6 +4099,20 @@
       }
     },
     {
+      "id": "solana-ecosystem-job-board:103893217",
+      "title": "Software Engineer, Runtime (JIT/VM)",
+      "company": "Anza",
+      "companyLogo": "https://cdn.getro.com/companies/a388f85a-eac6-4aec-9c10-883f7f1124c5-1760665338",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://apply.workable.com/anza-xyz/j/FDA69F7312",
+      "postedAt": "2026-12-23T11:54:24.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
       "id": "solana-ecosystem-job-board:103605844",
       "title": "Streaming Engineering Lead",
       "company": "Triton One",
@@ -4149,6 +4121,20 @@
       "remote": false,
       "url": "https://jobs.solana.com/companies/triton-one-2/jobs/103605844-streaming-engineering-lead",
       "postedAt": "2026-12-21T10:40:50.000Z",
+      "board": {
+        "id": "solana-ecosystem-job-board",
+        "title": "Solana Ecosystem Job Board"
+      }
+    },
+    {
+      "id": "solana-ecosystem-job-board:103448485",
+      "title": "Product Marketer",
+      "company": "Coinflow Labs",
+      "companyLogo": "https://cdn.getro.com/companies/71d8c9b4-c8c8-4383-ae17-9320d744f698-1761183423",
+      "location": "Chicago, IL, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/Coinflow/abe0d49c-03e8-4b99-99d2-850561849187",
+      "postedAt": "2026-12-18T20:48:20.000Z",
       "board": {
         "id": "solana-ecosystem-job-board",
         "title": "Solana Ecosystem Job Board"
@@ -4323,31 +4309,17 @@
       }
     },
     {
-      "id": "solana-ecosystem-job-board:102960737",
-      "title": "Product Manager - AI",
-      "company": "KAST",
-      "companyLogo": "https://cdn.getro.com/companies/e622b181-2625-4628-baf3-6e6889954fc6-1762134181",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://careers.kast.xyz/en/postings/d3e9f0db-3d25-4d34-8b20-3eab5bbc91fe",
-      "postedAt": "2026-12-15T10:43:54.000Z",
+      "id": "monad-ecosystem-job-board:102826608",
+      "title": "Quantitative Researcher",
+      "company": "Monad Foundation",
+      "companyLogo": "https://cdn.getro.com/companies/f98d3443-e565-5f19-9d7e-013d639190ae-1740054726",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/monad.foundation/23337fd9-9525-4a0f-9b71-0f47f9dadec4",
+      "postedAt": "2026-12-12T14:52:34.000Z",
       "board": {
-        "id": "solana-ecosystem-job-board",
-        "title": "Solana Ecosystem Job Board"
-      }
-    },
-    {
-      "id": "solana-ecosystem-job-board:102924070",
-      "title": "Platform Engineer",
-      "company": "Ergonia",
-      "companyLogo": "https://cdn.getro.com/companies/d45c0c14-5b1f-5641-b0ad-4403c62a210f-1749817723",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/platform-engineer-at-drw-4498345645",
-      "postedAt": "2026-12-14T17:50:05.000Z",
-      "board": {
-        "id": "solana-ecosystem-job-board",
-        "title": "Solana Ecosystem Job Board"
+        "id": "monad-ecosystem-job-board",
+        "title": "Monad Ecosystem Job Board"
       }
     },
     {
@@ -4729,199 +4701,213 @@
       }
     },
     {
-      "id": "bnb-chain-ecosystem-job-board:97826923",
-      "title": "Tech Ops Intern (Web3)",
-      "company": "BNB Chain",
-      "companyLogo": "https://cdn.getro.com/companies/aa6e9f0f-e295-4e8f-8ee0-4a379beadc5e-1761096791",
+      "id": "bnb-chain-ecosystem-job-board:95520580",
+      "title": "Senior AI Engineer",
+      "company": "Trust Wallet",
+      "companyLogo": "https://cdn.getro.com/companies/a4064e01-8ecd-4ea3-885d-b1e6fe76105e-1760837974",
       "location": "Remote",
-      "remote": false,
-      "url": "https://jobs.bnbchain.org/companies/bnb-chain/jobs/97826923-tech-ops-intern-web3",
-      "postedAt": "2026-10-23T08:57:54.000Z",
+      "remote": true,
+      "url": "https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a",
+      "postedAt": "2026-10-02T10:43:07.000Z",
       "board": {
         "id": "bnb-chain-ecosystem-job-board",
         "title": "BNB Chain Ecosystem Job Board"
       }
     },
     {
-      "id": "blockchain-association:103801021",
-      "title": "Workplace Experience Partner, Shanghai",
-      "company": "Jump Crypto",
-      "companyLogo": "https://cdn.getro.com/companies/f5001432-cf09-5163-8bd4-f502bce143d9-1749691375",
-      "location": "Shanghai, China",
+      "id": "blockchain-association:103925112",
+      "title": "Senior Agent, Customer Service (Polish Speaker)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Budapest, Hungary",
       "remote": false,
-      "url": "https://boards.greenhouse.io/jumptrading/jobs/8505849",
-      "postedAt": "2026-12-22T12:35:46.000Z",
+      "url": "https://boards.greenhouse.io/OKX/jobs/8241519003",
+      "postedAt": "2026-12-23T12:59:05.000Z",
       "board": {
         "id": "blockchain-association",
         "title": "Blockchain Association"
       }
     },
     {
-      "id": "blockchain-association:103799170",
-      "title": "Junior Infrastructure Support Technician",
+      "id": "blockchain-association:103925105",
+      "title": "Customer Experience Specialist, Social Media & Customer Complaints (Mandarin Speaking)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Kuala Lumpur, Malaysia",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8234036003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103925111",
+      "title": "Senior Agent, Customer Service (German Speaker)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Budapest, Hungary",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8241463003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103925108",
+      "title": "Senior Agent, Customer Service (Dutch Speaker)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Budapest, Hungary",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8241470003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103925102",
+      "title": "Customer Experience Specialist, Account & Compliance (Mandarin Speaking)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Kuala Lumpur, Malaysia",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8234013003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103925103",
+      "title": "Customer Experience Specialist, Comprehensive Service (Mandarin Speaking)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Kuala Lumpur, Malaysia",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8233972003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103925107",
+      "title": "Customer Experience Specialist, Web3, Trading & Escalation (Mandarin Speaking)",
+      "company": "OKX",
+      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
+      "location": "Kuala Lumpur, Malaysia",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/OKX/jobs/8242251003",
+      "postedAt": "2026-12-23T12:59:04.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103924761",
+      "title": "Sr. Human Resource Operations Specialist",
       "company": "Cumberland",
       "companyLogo": "https://cdn.getro.com/companies/58c2467a-66d6-4ee3-9e86-d0b6fe5c82ab-1761644569",
-      "location": "Montreal, QC, Canada",
+      "location": "Chicago, IL, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/drweng/jobs/8506824",
-      "postedAt": "2026-12-22T12:32:10.000Z",
+      "url": "https://boards.greenhouse.io/drweng/jobs/8509498",
+      "postedAt": "2026-12-23T12:57:18.000Z",
       "board": {
         "id": "blockchain-association",
         "title": "Blockchain Association"
       }
     },
     {
-      "id": "blockchain-association:103730859",
-      "title": "Frontend Engineer",
-      "company": "Dinari",
-      "companyLogo": "https://cdn.getro.com/companies/6f28521f-9854-5ca1-8161-eefaea51bc68-1748398398",
-      "location": "San Mateo, CA, USA",
-      "remote": true,
-      "url": "https://wellfound.com/company/dinari/jobs/5377470-frontend-engineer",
-      "postedAt": "2026-12-22T09:45:28.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103724468",
-      "title": "Product Manager",
-      "company": "Bullish",
-      "companyLogo": "https://cdn.getro.com/companies/ab8ab873-7f6f-413e-849f-fee70f9a7bb4-1762911468",
-      "location": "Braga, Portugal",
-      "remote": false,
-      "url": "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Braga-Portugal/Product-Manager_JR2001353",
-      "postedAt": "2026-12-22T08:17:09.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103724467",
-      "title": "Senior Product Manager",
-      "company": "Bullish",
-      "companyLogo": "https://cdn.getro.com/companies/ab8ab873-7f6f-413e-849f-fee70f9a7bb4-1762911468",
-      "location": "Braga, Portugal",
-      "remote": false,
-      "url": "https://bullish.wd3.myworkdayjobs.com/Bullish/job/Braga-Portugal/Senior-Product-Manager_JR2001352",
-      "postedAt": "2026-12-22T08:17:08.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103661150",
-      "title": "Derivatives Trader",
+      "id": "blockchain-association:103895281",
+      "title": "Product Operations Associate",
       "company": "Crypto.com",
       "companyLogo": "https://cdn.getro.com/companies/e7a18a88-470a-4fdf-b056-260a198dc053-1762220391",
-      "location": "London, UK",
+      "location": "Shenzhen, Guangdong, China",
       "remote": false,
-      "url": "https://jobs.lever.co/crypto/0881a6eb-540f-4311-a142-5bd78fa1f222",
-      "postedAt": "2026-12-21T16:13:02.000Z",
+      "url": "https://jobs.lever.co/crypto/f9b494dd-aeb1-462c-9136-4780f9be1190",
+      "postedAt": "2026-12-23T11:59:01.000Z",
       "board": {
         "id": "blockchain-association",
         "title": "Blockchain Association"
       }
     },
     {
-      "id": "blockchain-association:103661152",
-      "title": "Derivatives Trader",
+      "id": "blockchain-association:103895270",
+      "title": "Product Operations Associate",
+      "company": "Crypto.com",
+      "companyLogo": "https://cdn.getro.com/companies/e7a18a88-470a-4fdf-b056-260a198dc053-1762220391",
+      "location": "Taipei City, Taiwan",
+      "remote": false,
+      "url": "https://jobs.lever.co/crypto/7734101d-08e2-4c96-8472-e6c83b11a608",
+      "postedAt": "2026-12-23T11:59:01.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103895277",
+      "title": "Product Operations Associate",
+      "company": "Crypto.com",
+      "companyLogo": "https://cdn.getro.com/companies/e7a18a88-470a-4fdf-b056-260a198dc053-1762220391",
+      "location": "Singapore",
+      "remote": false,
+      "url": "https://jobs.lever.co/crypto/d4cbd0d5-a472-4004-a370-7fabaa0a5724",
+      "postedAt": "2026-12-23T11:59:01.000Z",
+      "board": {
+        "id": "blockchain-association",
+        "title": "Blockchain Association"
+      }
+    },
+    {
+      "id": "blockchain-association:103895265",
+      "title": "Product Operations Associate",
       "company": "Crypto.com",
       "companyLogo": "https://cdn.getro.com/companies/e7a18a88-470a-4fdf-b056-260a198dc053-1762220391",
       "location": "Hong Kong",
       "remote": false,
-      "url": "https://jobs.lever.co/crypto/4a9e39c5-3d71-465d-9bc3-e14ab4860489",
-      "postedAt": "2026-12-21T16:13:02.000Z",
+      "url": "https://jobs.lever.co/crypto/0c0a5ea3-b922-41df-918d-87e55603bdc6",
+      "postedAt": "2026-12-23T11:59:01.000Z",
       "board": {
         "id": "blockchain-association",
         "title": "Blockchain Association"
       }
     },
     {
-      "id": "blockchain-association:103656422",
-      "title": "(Principal/Senior) Product Manager, Advanced Trading",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "Singapore",
+      "id": "castle-ventures:103865740",
+      "title": "GTM Associate",
+      "company": "Meow",
+      "companyLogo": "https://cdn.getro.com/companies/c73417dd-5cb1-4690-a835-169f3f4ea2e3-1762825012",
+      "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239938003",
-      "postedAt": "2026-12-21T15:52:40.000Z",
+      "url": "https://jobs.ashbyhq.com/meow/24e08b09-f7fe-4271-863c-ecc3d73d9fba",
+      "postedAt": "2026-12-23T10:44:50.000Z",
       "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
       }
     },
     {
-      "id": "blockchain-association:103656418",
-      "title": "(Principal/Senior) Product Manager, Advanced Trading",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "hong kong",
+      "id": "castle-ventures:103775728",
+      "title": "Software Engineer",
+      "company": "Meow",
+      "companyLogo": "https://cdn.getro.com/companies/c73417dd-5cb1-4690-a835-169f3f4ea2e3-1762825012",
+      "location": "New York, NY, USA",
       "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239937003",
-      "postedAt": "2026-12-21T15:52:40.000Z",
+      "url": "https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c",
+      "postedAt": "2026-12-22T11:49:02.000Z",
       "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103656426",
-      "title": "Senior Manager, Software and Digital Assets Technology Audit",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "Singapore",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239935003",
-      "postedAt": "2026-12-21T15:52:40.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103656435",
-      "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "hong kong",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239882003",
-      "postedAt": "2026-12-21T15:52:40.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103656431",
-      "title": "(Senior) Product Manager, Wallet as a Service (WaaS) - Enterprise Wallet",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "Singapore",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239897003",
-      "postedAt": "2026-12-21T15:52:40.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
-      }
-    },
-    {
-      "id": "blockchain-association:103656409",
-      "title": "Fraud Risk Strategy Expert, Anti-Scam",
-      "company": "OKX",
-      "companyLogo": "https://cdn.getro.com/companies/4850100e-68ad-4cda-ae65-9d575d9e53af-1761096891",
-      "location": "hong kong",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/OKX/jobs/8239904003",
-      "postedAt": "2026-12-21T15:52:39.000Z",
-      "board": {
-        "id": "blockchain-association",
-        "title": "Blockchain Association"
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
       }
     },
     {
@@ -4946,20 +4932,6 @@
       "location": "United States",
       "remote": false,
       "url": "https://jobs.ashbyhq.com/meow/ff6c73d8-a7d0-45d8-8c07-de7bf4c29acb",
-      "postedAt": "2026-12-22T11:49:02.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103775728",
-      "title": "Software Engineer",
-      "company": "Meow",
-      "companyLogo": "https://cdn.getro.com/companies/c73417dd-5cb1-4690-a835-169f3f4ea2e3-1762825012",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c",
       "postedAt": "2026-12-22T11:49:02.000Z",
       "board": {
         "id": "castle-ventures",
@@ -5135,59 +5107,17 @@
       }
     },
     {
-      "id": "castle-ventures:103190244",
-      "title": "Senior Product Manager, Wallet Experience",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/senior-product-manager-wallet-experience-at-f%C3%A9lix-4489293858",
-      "postedAt": "2026-12-16T18:01:57.000Z",
+      "id": "jump-crypto:103533767",
+      "title": "Draw Analyst, Construction",
+      "company": "Figure Markets",
+      "companyLogo": "https://cdn.getro.com/companies/8ee1a0e9-8a52-4018-9870-18a5ffbe2cbe-1762393225",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://boards.greenhouse.io/figure/jobs/8993326002",
+      "postedAt": "2026-12-19T13:47:52.000Z",
       "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103190245",
-      "title": "Sr. Growth Program Manager",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Buenos Aires, BA, Argentina",
-      "remote": false,
-      "url": "https://ar.linkedin.com/jobs/view/sr-growth-program-manager-at-f%C3%A9lix-4501962837",
-      "postedAt": "2026-12-16T18:01:57.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103190241",
-      "title": "Senior Full Stack Engineer (Mobile Frontend Oriented) (Brazil)",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Brazil",
-      "remote": false,
-      "url": "https://br.linkedin.com/jobs/view/senior-full-stack-engineer-mobile-frontend-oriented-brazil-at-f%C3%A9lix-4499756940",
-      "postedAt": "2026-12-16T18:01:56.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103190242",
-      "title": "Senior Workforce Manager",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Mexico",
-      "remote": false,
-      "url": "https://mx.linkedin.com/jobs/view/senior-workforce-manager-at-f%C3%A9lix-4499345063",
-      "postedAt": "2026-12-16T18:01:56.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
+        "id": "jump-crypto",
+        "title": "Jump Crypto"
       }
     },
     {
@@ -5311,62 +5241,6 @@
       "remote": false,
       "url": "https://boards.greenhouse.io/figure/jobs/8955869002",
       "postedAt": "2026-12-12T14:47:51.000Z",
-      "board": {
-        "id": "jump-crypto",
-        "title": "Jump Crypto"
-      }
-    },
-    {
-      "id": "jump-crypto:102736713",
-      "title": "Compliance Manager - FIU",
-      "company": "BitGo",
-      "companyLogo": "https://cdn.getro.com/companies/2c623ac4-2a45-44f4-a0df-d4f88f89befd-1761644645",
-      "location": "India",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/bitgo/jobs/8977740002",
-      "postedAt": "2026-12-11T18:32:14.000Z",
-      "board": {
-        "id": "jump-crypto",
-        "title": "Jump Crypto"
-      }
-    },
-    {
-      "id": "jump-crypto:102664715",
-      "title": "Senior Smart Contract Engineer",
-      "company": "0x",
-      "companyLogo": "https://cdn.getro.com/companies/3a60bab8-354a-455b-b3ee-16002c39c922-1764121152",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://jobs.ashbyhq.com/0x/2e757d9e-0ecc-4720-a505-c632360fe54f",
-      "postedAt": "2026-12-11T16:21:00.000Z",
-      "board": {
-        "id": "jump-crypto",
-        "title": "Jump Crypto"
-      }
-    },
-    {
-      "id": "jump-crypto:102194495",
-      "title": "Senior Product Manager, Securities & Commodities",
-      "company": "Bitpanda",
-      "companyLogo": "https://cdn.getro.com/companies/d971b588-a218-47c9-b091-80db3a066688-1760578570",
-      "location": "Vienna, Austria",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/bitpanda/jobs/5059998101",
-      "postedAt": "2026-12-07T21:42:44.000Z",
-      "board": {
-        "id": "jump-crypto",
-        "title": "Jump Crypto"
-      }
-    },
-    {
-      "id": "jump-crypto:101893530",
-      "title": "Staff Applied Scientist, Property Analytics",
-      "company": "Figure Markets",
-      "companyLogo": "https://cdn.getro.com/companies/8ee1a0e9-8a52-4018-9870-18a5ffbe2cbe-1762393225",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://boards.greenhouse.io/figure/jobs/8961599002",
-      "postedAt": "2026-12-03T13:27:32.000Z",
       "board": {
         "id": "jump-crypto",
         "title": "Jump Crypto"
