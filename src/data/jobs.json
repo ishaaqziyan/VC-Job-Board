@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T14:55:16.168Z",
+  "fetchedAt": "2027-01-02T13:38:59.579Z",
   "boards": [
     {
       "id": "a16z-crypto",
@@ -47,7 +47,7 @@
       "id": "polychain-capital",
       "title": "Polychain Capital",
       "fetched": 20,
-      "total": 723,
+      "total": 722,
       "skipped": null
     },
     {
@@ -82,7 +82,7 @@
       "id": "sv-angel",
       "title": "SV Angel",
       "fetched": 20,
-      "total": 2475,
+      "total": 2476,
       "skipped": null
     },
     {
@@ -117,7 +117,7 @@
       "id": "coinbase-ventures",
       "title": "Coinbase Ventures",
       "fetched": 20,
-      "total": 367,
+      "total": 368,
       "skipped": null
     },
     {
@@ -187,7 +187,7 @@
       "id": "blockchain-capital",
       "title": "Blockchain Capital",
       "fetched": 20,
-      "total": 582,
+      "total": 581,
       "skipped": null
     },
     {
@@ -208,7 +208,7 @@
       "id": "foundation-capital",
       "title": "Foundation Capital",
       "fetched": 19,
-      "total": 1376,
+      "total": 1372,
       "skipped": null
     },
     {
@@ -271,7 +271,7 @@
       "id": "blockchain-association",
       "title": "Blockchain Association",
       "fetched": 20,
-      "total": 1653,
+      "total": 1652,
       "skipped": null
     },
     {
@@ -571,13 +571,13 @@
       }
     },
     {
-      "id": "multicoin-capital:103934932",
-      "title": "Casting Technician, F6 (3rd Shift)",
+      "id": "multicoin-capital:103934935",
+      "title": "Strategy & Operations Intern",
       "company": "StreamingFast",
       "companyLogo": "https://cdn.getro.com/companies/545e5a67-d915-4487-846e-18f69d52e690-1761558080",
-      "location": "Kutztown, PA, USA",
+      "location": "Los Angeles, CA, USA",
       "remote": false,
-      "url": "https://www.linkedin.com/jobs/view/casting-technician-f6-3rd-shift-at-hadrian-4503131466",
+      "url": "https://www.linkedin.com/jobs/view/strategy-operations-intern-at-hadrian-4503559135",
       "postedAt": "2026-12-23T13:39:44.000Z",
       "board": {
         "id": "multicoin-capital",
@@ -879,6 +879,20 @@
       }
     },
     {
+      "id": "polychain-capital:104250721",
+      "title": "Business Development Manager (Structured Products)",
+      "company": "Matrixport",
+      "companyLogo": "https://cdn.getro.com/companies/915988a8-b281-4e76-988c-9198ef0cfa9d-1762998167",
+      "location": "Singapore",
+      "remote": false,
+      "url": "https://sg.linkedin.com/jobs/view/business-development-manager-structured-products-at-bit-official-4505828735",
+      "postedAt": "2026-12-29T12:46:41.000Z",
+      "board": {
+        "id": "polychain-capital",
+        "title": "Polychain Capital"
+      }
+    },
+    {
       "id": "polychain-capital:104250719",
       "title": "Business Development Manager (Structured Products)",
       "company": "Matrixport",
@@ -942,20 +956,6 @@
       "location": "hong kong",
       "remote": false,
       "url": "https://hk.linkedin.com/jobs/view/business-development-manager-at-bit-official-4505533638",
-      "postedAt": "2026-12-29T12:46:41.000Z",
-      "board": {
-        "id": "polychain-capital",
-        "title": "Polychain Capital"
-      }
-    },
-    {
-      "id": "polychain-capital:104250721",
-      "title": "Business Development Manager (Structured Products)",
-      "company": "Matrixport",
-      "companyLogo": "https://cdn.getro.com/companies/915988a8-b281-4e76-988c-9198ef0cfa9d-1762998167",
-      "location": "Singapore",
-      "remote": false,
-      "url": "https://sg.linkedin.com/jobs/view/business-development-manager-structured-products-at-bit-official-4505828735",
       "postedAt": "2026-12-29T12:46:41.000Z",
       "board": {
         "id": "polychain-capital",
@@ -1719,34 +1719,6 @@
       }
     },
     {
-      "id": "digital-currency-group:104092080",
-      "title": "Functional Safety Engineer",
-      "company": "SafeWorld",
-      "companyLogo": "https://cdn.getro.com/companies/bb6811c6-e87e-40b9-8914-0aa3a92684a8-1786882533",
-      "location": null,
-      "remote": false,
-      "url": "https://www.safeworld.ai/careers#90ijfjj8zq7eda476uwtpigl6&:~:text=Functional%20Safety%20Engineer",
-      "postedAt": "2026-12-26T11:22:53.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
-      "id": "digital-currency-group:104092079",
-      "title": "Solutions Engineer",
-      "company": "SafeWorld",
-      "companyLogo": "https://cdn.getro.com/companies/bb6811c6-e87e-40b9-8914-0aa3a92684a8-1786882533",
-      "location": null,
-      "remote": false,
-      "url": "https://www.safeworld.ai/careers#4v7rzn8y8422a382u073ddvt0&:~:text=Solutions%20Engineer",
-      "postedAt": "2026-12-26T11:22:53.000Z",
-      "board": {
-        "id": "digital-currency-group",
-        "title": "Digital Currency Group"
-      }
-    },
-    {
       "id": "digital-currency-group:104092082",
       "title": "Founding Business Development",
       "company": "SafeWorld",
@@ -1758,6 +1730,104 @@
       "board": {
         "id": "digital-currency-group",
         "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:104092084",
+      "title": "Student Interns",
+      "company": "SafeWorld",
+      "companyLogo": "https://cdn.getro.com/companies/bb6811c6-e87e-40b9-8914-0aa3a92684a8-1786882533",
+      "location": null,
+      "remote": false,
+      "url": "https://www.safeworld.ai/careers#5fv0024b9u8fxbo7xw9wkqsg1&:~:text=Student%20Interns",
+      "postedAt": "2026-12-26T11:22:53.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "digital-currency-group:104092081",
+      "title": "Founding Marketer",
+      "company": "SafeWorld",
+      "companyLogo": "https://cdn.getro.com/companies/bb6811c6-e87e-40b9-8914-0aa3a92684a8-1786882533",
+      "location": null,
+      "remote": false,
+      "url": "https://www.safeworld.ai/careers#80ld88leq05cwbm8mkq6ja3rl&:~:text=Founding%20Marketer",
+      "postedAt": "2026-12-26T11:22:53.000Z",
+      "board": {
+        "id": "digital-currency-group",
+        "title": "Digital Currency Group"
+      }
+    },
+    {
+      "id": "sv-angel:104507094",
+      "title": "Manufacturing Procurement Professionals: Feedback on Purchasing Scenarios",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "United States",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/terac/e8827b93-2ea6-40a6-86ec-b8fa882de06c",
+      "postedAt": "2027-01-02T11:41:43.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:104507098",
+      "title": "Accounts Payable Professionals: Review Realistic Invoice Scenarios",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "India",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/terac/2b809a2e-8045-4a29-9e0a-59e3f5c4fce0",
+      "postedAt": "2027-01-02T11:41:43.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:104507095",
+      "title": "Audit Professionals: Paid Review of Financial Controls",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "India",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/terac/b54e2513-d9c5-4620-85f6-4e87dcc401d2",
+      "postedAt": "2027-01-02T11:41:43.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:104507096",
+      "title": "Sourcing Professionals: Evaluate Category Management Scenarios",
+      "company": "Terac",
+      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
+      "location": "India",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/terac/865f18f4-0a73-49b0-8466-607133965a83",
+      "postedAt": "2027-01-02T11:41:43.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
+      }
+    },
+    {
+      "id": "sv-angel:104503493",
+      "title": "Staff Product Manager, Connectors",
+      "company": "Xata.io",
+      "companyLogo": "https://cdn.getro.com/companies/6c5b5ae2-6a66-4330-a35a-1c0fe45e608d-1762220378",
+      "location": "San Francisco, CA, USA",
+      "remote": false,
+      "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+      "postedAt": "2027-01-02T10:28:22.000Z",
+      "board": {
+        "id": "sv-angel",
+        "title": "SV Angel"
       }
     },
     {
@@ -1965,76 +2035,6 @@
       "remote": false,
       "url": "https://www.ycombinator.com/companies/corgi/jobs/a2mroEz-underwriter-italy",
       "postedAt": "2026-12-31T11:06:23.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:104374718",
-      "title": "Engineering Intern (2027 Summer)",
-      "company": "Terac",
-      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137",
-      "postedAt": "2026-12-31T10:45:36.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:104374719",
-      "title": "Affiliate Marketing Specialists: Contract Role for Division Build-Out",
-      "company": "Terac",
-      "companyLogo": "https://cdn.getro.com/companies/8ef72eac-0412-4c26-95a9-f192cd168389-1767874734",
-      "location": "United States",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/terac/f573c31c-9104-4806-b19d-b895aa463db7",
-      "postedAt": "2026-12-31T10:45:36.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:104344926",
-      "title": "Senior Director, Sales Strategy & Operations",
-      "company": "Ethos Life",
-      "companyLogo": "https://cdn.getro.com/companies/796491ff-824f-450f-81e1-7acb842ca8a9-1761529305",
-      "location": "United States",
-      "remote": true,
-      "url": "https://boards.greenhouse.io/ethoslife/jobs/8987334002",
-      "postedAt": "2026-12-30T13:00:58.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:104327202",
-      "title": "Institutional Relationship Associate",
-      "company": "Corgi",
-      "companyLogo": "https://cdn.getro.com/companies/cbe37e46-1fd7-484c-a26c-bbef26540242-1760404952",
-      "location": "New York, NY, USA",
-      "remote": false,
-      "url": "https://www.ycombinator.com/companies/corgi/jobs/UAolsqf-institutional-relationship-associate",
-      "postedAt": "2026-12-30T12:17:10.000Z",
-      "board": {
-        "id": "sv-angel",
-        "title": "SV Angel"
-      }
-    },
-    {
-      "id": "sv-angel:104325928",
-      "title": "Senior Client Success Manager, Gold",
-      "company": "Garner Health",
-      "companyLogo": "https://cdn.getro.com/companies/32161716-d25c-40c0-9c29-ce1c9959184c-1761298969",
-      "location": "Remote",
-      "remote": true,
-      "url": "https://boards.greenhouse.io/garnerhealth/jobs/6308290004",
-      "postedAt": "2026-12-30T12:13:10.000Z",
       "board": {
         "id": "sv-angel",
         "title": "SV Angel"
@@ -2433,20 +2433,6 @@
       }
     },
     {
-      "id": "coinbase-ventures:104206732",
-      "title": "Support Group Lead",
-      "company": "Wave Mobile Money",
-      "companyLogo": "https://cdn.getro.com/companies/0d32a2a0-7a88-472c-9765-8566eb03fe86-1761788675",
-      "location": "Bamako, Mali",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/wavemm1/jobs/6306893004",
-      "postedAt": "2026-12-29T10:34:58.000Z",
-      "board": {
-        "id": "coinbase-ventures",
-        "title": "Coinbase Ventures"
-      }
-    },
-    {
       "id": "coinbase-ventures:104206729",
       "title": "Support Group Lead",
       "company": "Wave Mobile Money",
@@ -2454,6 +2440,20 @@
       "location": "Vallée du Bandama District, Côte d'Ivoire",
       "remote": false,
       "url": "https://boards.greenhouse.io/wavemm1/jobs/6306884004",
+      "postedAt": "2026-12-29T10:34:58.000Z",
+      "board": {
+        "id": "coinbase-ventures",
+        "title": "Coinbase Ventures"
+      }
+    },
+    {
+      "id": "coinbase-ventures:104206732",
+      "title": "Support Group Lead",
+      "company": "Wave Mobile Money",
+      "companyLogo": "https://cdn.getro.com/companies/0d32a2a0-7a88-472c-9765-8566eb03fe86-1761788675",
+      "location": "Bamako, Mali",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/wavemm1/jobs/6306893004",
       "postedAt": "2026-12-29T10:34:58.000Z",
       "board": {
         "id": "coinbase-ventures",
@@ -2629,20 +2629,6 @@
       }
     },
     {
-      "id": "dragonfly-capital:104370567",
-      "title": "Regulatory Compliance Director",
-      "company": "Bybit",
-      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
-      "location": "Abu Dhabi - United Arab Emirates",
-      "remote": false,
-      "url": "https://boards.greenhouse.io/bybit/jobs/5090361101",
-      "postedAt": "2026-12-31T09:58:29.000Z",
-      "board": {
-        "id": "dragonfly-capital",
-        "title": "Dragonfly Capital"
-      }
-    },
-    {
       "id": "dragonfly-capital:104370566",
       "title": "Office Administration Lead, Lithuania",
       "company": "Bybit",
@@ -2650,6 +2636,20 @@
       "location": "Vilnius, Lithuania",
       "remote": false,
       "url": "https://boards.greenhouse.io/bybit/jobs/5088470101",
+      "postedAt": "2026-12-31T09:58:29.000Z",
+      "board": {
+        "id": "dragonfly-capital",
+        "title": "Dragonfly Capital"
+      }
+    },
+    {
+      "id": "dragonfly-capital:104370567",
+      "title": "Regulatory Compliance Director",
+      "company": "Bybit",
+      "companyLogo": "https://cdn.getro.com/companies/9b7044e8-156a-4d6f-8f5b-277a2b258430-1763516394",
+      "location": "Abu Dhabi - United Arab Emirates",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/bybit/jobs/5090361101",
       "postedAt": "2026-12-31T09:58:29.000Z",
       "board": {
         "id": "dragonfly-capital",
@@ -3035,6 +3035,34 @@
       }
     },
     {
+      "id": "longhash-ventures:104506175",
+      "title": "Senior Frontend Engineer",
+      "company": "Decent Land Labs",
+      "companyLogo": "https://cdn.getro.com/companies/13fb0d86-b043-49c6-bc87-f4aa16e90ab1-1762393065",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://web3.career/senior-frontend-engineer-startale/157212",
+      "postedAt": "2027-01-02T11:32:57.000Z",
+      "board": {
+        "id": "longhash-ventures",
+        "title": "Longhash Ventures"
+      }
+    },
+    {
+      "id": "longhash-ventures:104506176",
+      "title": "Front-end Developer (Futures)",
+      "company": "Decent Land Labs",
+      "companyLogo": "https://cdn.getro.com/companies/13fb0d86-b043-49c6-bc87-f4aa16e90ab1-1762393065",
+      "location": "Hong Kong",
+      "remote": false,
+      "url": "https://web3.career/front-end-developer-futures-binance/157169",
+      "postedAt": "2027-01-02T11:32:57.000Z",
+      "board": {
+        "id": "longhash-ventures",
+        "title": "Longhash Ventures"
+      }
+    },
+    {
       "id": "longhash-ventures:104428231",
       "title": "Product Manager, Agent Platform",
       "company": "Zero Gravity",
@@ -3211,34 +3239,6 @@
       "remote": false,
       "url": "https://jobs.ashbyhq.com/hyperbolic/c0bc419e-6921-4f17-a65a-a3ea40506a58",
       "postedAt": "2026-12-09T12:24:10.000Z",
-      "board": {
-        "id": "longhash-ventures",
-        "title": "Longhash Ventures"
-      }
-    },
-    {
-      "id": "longhash-ventures:102047885",
-      "title": "Revenue Operations Manager",
-      "company": "Hyperbolic",
-      "companyLogo": "https://cdn.getro.com/companies/e3b4f959-3f71-49ed-8595-e8f3a14f2755-1761442248",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/hyperbolic/29b36d09-a044-4742-afa3-b01e37ede397",
-      "postedAt": "2026-12-05T12:24:13.000Z",
-      "board": {
-        "id": "longhash-ventures",
-        "title": "Longhash Ventures"
-      }
-    },
-    {
-      "id": "longhash-ventures:101816587",
-      "title": "Deployment Manager, Compute",
-      "company": "Hyperbolic",
-      "companyLogo": "https://cdn.getro.com/companies/e3b4f959-3f71-49ed-8595-e8f3a14f2755-1761442248",
-      "location": "San Francisco, CA, USA",
-      "remote": false,
-      "url": "https://jobs.ashbyhq.com/hyperbolic/345a7035-fc23-4f10-80a0-32a168d69163",
-      "postedAt": "2026-12-03T11:14:24.000Z",
       "board": {
         "id": "longhash-ventures",
         "title": "Longhash Ventures"
@@ -5079,6 +5079,48 @@
       }
     },
     {
+      "id": "castle-ventures:103970366",
+      "title": "Payouts Partnerships Lead",
+      "company": "Félix",
+      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
+      "location": "Buenos Aires, Argentina",
+      "remote": false,
+      "url": "https://ar.linkedin.com/jobs/view/payouts-partnerships-lead-at-f%C3%A9lix-4504091024",
+      "postedAt": "2026-12-23T18:30:02.000Z",
+      "board": {
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
+      }
+    },
+    {
+      "id": "castle-ventures:103970363",
+      "title": "Data Scientist, Credit Risk",
+      "company": "Félix",
+      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
+      "location": "Buenos Aires, BA, Argentina",
+      "remote": false,
+      "url": "https://ar.linkedin.com/jobs/view/data-scientist-credit-risk-at-f%C3%A9lix-4504800774",
+      "postedAt": "2026-12-23T18:30:02.000Z",
+      "board": {
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
+      }
+    },
+    {
+      "id": "castle-ventures:103970362",
+      "title": "Lifecycle and CRM Lead",
+      "company": "Félix",
+      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
+      "location": "Buenos Aires, BA, Argentina",
+      "remote": false,
+      "url": "https://ar.linkedin.com/jobs/view/lifecycle-and-crm-lead-at-f%C3%A9lix-4500295256",
+      "postedAt": "2026-12-23T18:30:02.000Z",
+      "board": {
+        "id": "castle-ventures",
+        "title": "Castle Ventures"
+      }
+    },
+    {
       "id": "castle-ventures:103970368",
       "title": "Payouts & FX Partnerships Associate",
       "company": "Félix",
@@ -5128,48 +5170,6 @@
       "location": "Mexico City, Mexico",
       "remote": false,
       "url": "https://mx.linkedin.com/jobs/view/payouts-partnerships-lead-at-f%C3%A9lix-4504069946",
-      "postedAt": "2026-12-23T18:30:02.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103970366",
-      "title": "Payouts Partnerships Lead",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Buenos Aires, Argentina",
-      "remote": false,
-      "url": "https://ar.linkedin.com/jobs/view/payouts-partnerships-lead-at-f%C3%A9lix-4504091024",
-      "postedAt": "2026-12-23T18:30:02.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103970363",
-      "title": "Data Scientist, Credit Risk",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Buenos Aires, BA, Argentina",
-      "remote": false,
-      "url": "https://ar.linkedin.com/jobs/view/data-scientist-credit-risk-at-f%C3%A9lix-4504800774",
-      "postedAt": "2026-12-23T18:30:02.000Z",
-      "board": {
-        "id": "castle-ventures",
-        "title": "Castle Ventures"
-      }
-    },
-    {
-      "id": "castle-ventures:103970362",
-      "title": "Lifecycle and CRM Lead",
-      "company": "Félix",
-      "companyLogo": "https://cdn.getro.com/companies/fecd430a-82f6-4811-bc43-fd8fc7f0e0f0-1764812359",
-      "location": "Buenos Aires, BA, Argentina",
-      "remote": false,
-      "url": "https://ar.linkedin.com/jobs/view/lifecycle-and-crm-lead-at-f%C3%A9lix-4500295256",
       "postedAt": "2026-12-23T18:30:02.000Z",
       "board": {
         "id": "castle-ventures",
